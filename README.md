@@ -1,6 +1,6 @@
 # Ownit Clone
 
-Static, locally served reference capture of [ownit.xyz](https://ownit.xyz/), including the public landing page, docs, app shell, fonts, images, and captured public routes.
+Static, locally served reference clone of [ownit.xyz](https://ownit.xyz/), including the public landing page, docs, app shell, loading/auth route entrypoints, fonts, images, and captured public routes.
 
 ## Run locally
 

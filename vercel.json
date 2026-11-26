@@ -1,0 +1,11 @@
+{
+  "framework": null,
+  "rewrites": [
+    { "source": "/app", "destination": "/app/index.html" },
+    { "source": "/app/", "destination": "/app/index.html" },
+    { "source": "/app/auth", "destination": "/app/index.html" },
+    { "source": "/app/:path*", "destination": "/app/index.html" },
+    { "source": "/signin", "destination": "/app/auth" },
+    { "source": "/login", "destination": "/app/auth" }
+  ]
+}

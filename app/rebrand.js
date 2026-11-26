@@ -1,0 +1,60 @@
+(function () {
+  const brand = window.OWNIT_BRAND || {};
+  const colors = brand.colors || {};
+  const root = document.documentElement;
+  const vars = {
+    "--brand-background": colors.background,
+    "--brand-surface": colors.surface,
+    "--brand-foreground": colors.foreground,
+    "--brand-muted": colors.muted,
+    "--brand-accent": colors.accent,
+    "--brand-accent-strong": colors.accentStrong
+  };
+  Object.entries(vars).forEach(([key, value]) => value && root.style.setProperty(key, value));
+  if (brand.name) document.title = brand.name;
+
+  const replacements = brand.text || {};
+  const applyText = (node) => {
+    if (node.nodeType === Node.TEXT_NODE) {
+      let value = node.nodeValue;
+      Object.entries(replacements).forEach(([from, to]) => {
+        if (from && to && value.includes(from)) value = value.split(from).join(to);
+      });
+      node.nodeValue = value;
+    } else if (node.nodeType === Node.ELEMENT_NODE && !["SCRIPT", "STYLE"].includes(node.tagName)) {
+      node.childNodes.forEach(applyText);
+    }
+  };
+
+  const applyLogo = () => {
+    if (!brand.logoUrl) return;
+    document.querySelectorAll("img").forEach((img) => {
+      const hint = `${img.alt || ""} ${img.src || ""}`.toLowerCase();
+      if (hint.includes("logo") || hint.includes("ownit") || img.closest("header,nav")) {
+        img.src = brand.logoUrl;
+      }
+    });
+    document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]').forEach((link) => {
+      if (brand.faviconUrl || brand.logoUrl) link.href = brand.faviconUrl || brand.logoUrl;
+    });
+  };
+
+  const apply = () => {
+    applyText(document.body);
+    applyLogo();
+    document.body.dataset.brand = brand.shortName || brand.name || "brand";
+  };
+
+  const style = document.createElement("style");
+  style.textContent = `
+    :root { color-scheme: dark; }
+    body { background: var(--brand-background, #000) !important; color: var(--brand-foreground, #f5f5f5); }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--brand-accent, #97fce4) !important; outline-offset: 3px; }
+    [data-brand] img { transition: transform .2s ease, filter .2s ease; }
+    [data-brand] img:hover { transform: scale(1.04); }
+  `;
+  document.head.appendChild(style);
+  const observer = new MutationObserver(() => apply());
+  observer.observe(document.documentElement, { childList: true, subtree: true });
+  if (document.body) apply(); else document.addEventListener("DOMContentLoaded", apply, { once: true });
+})();

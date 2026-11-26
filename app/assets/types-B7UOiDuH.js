@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-C_s2cVnS.js";function t(){return e=>e}function n(){return(n=e((()=>{})))()}export{n,t};

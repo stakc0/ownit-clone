@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-C_s2cVnS.js";import{n as t,r as n}from"./runtime-BwyJHxgJ.js";var r;function i(){return(i=e((()=>{n(),r=(e={},n={})=>(n.locale??t())===`fr`?`Conditions générales`:`Terms and conditions`})))()}export{i as n,r as t};
