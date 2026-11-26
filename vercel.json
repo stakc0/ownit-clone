@@ -5,7 +5,10 @@
     { "source": "/app/", "destination": "/app/index.html" },
     { "source": "/app/auth", "destination": "/app/index.html" },
     { "source": "/app/:path*", "destination": "/app/index.html" },
-    { "source": "/signin", "destination": "/app/auth" },
-    { "source": "/login", "destination": "/app/auth" }
+    { "source": "/signin", "destination": "/app/index.html" },
+    { "source": "/signin/", "destination": "/app/index.html" },
+    { "source": "/sign-in", "destination": "/app/index.html" },
+    { "source": "/login", "destination": "/app/index.html" },
+    { "source": "/login/", "destination": "/app/index.html" }
   ]
 }
