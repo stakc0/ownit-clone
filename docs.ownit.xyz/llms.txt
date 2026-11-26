@@ -1,0 +1,44 @@
+# OWNIT
+
+- [About OWNIT](https://docs.ownit.xyz/index.md): Prop trading evaluations: pass a one-step evaluation, trade a funded simulated account, earn a reward of 90% of the simulated profit.
+- [Why OWNIT](https://docs.ownit.xyz/why-ownit.md): Funded simulated accounts allocated on trading skill: why the evaluation exists and what it changes for a trader.
+- [FAQ](https://docs.ownit.xyz/faq.md): Common questions on joining OWNIT, the evaluation rules, trading limits, funded accounts, payouts, and refunds.
+- [Set up an account](https://docs.ownit.xyz/getting-started/account-set-up.md): Sign up, choose an evaluation, pay, set up the platform, and start trading.
+- [Choose an evaluation](https://docs.ownit.xyz/getting-started/choosing-a-challenge.md): One-step evaluation: the objectives, five account sizes from 5k to 100k, and the fee for each.
+- [Start trading](https://docs.ownit.xyz/getting-started/your-first-trade.md): Pick a market, place an order, and manage the position from Orders, Positions, and Trade History.
+- [One platform, switchable exchanges](https://docs.ownit.xyz/platform/switchable-markets.md): One account and one set of rules, across more than one venue. Hyperliquid today, Phoenix and Lighter next.
+- [Evaluations](https://docs.ownit.xyz/platform/challenges.md): What an evaluation is, the four stages from purchase to payout, and how to switch between accounts.
+- [Desk](https://docs.ownit.xyz/platform/desk.md): The Desk is the performance page showing the equity chart, P&L calendar, status, statistics, and open positions for the selected account.
+- [Payouts](https://docs.ownit.xyz/platform/payouts.md): Payout terms, how to request one, and what the payout table records.
+- [Charts](https://docs.ownit.xyz/platform/charts.md): Intervals, chart settings, the indicator library, drawing tools, and the interface appearance settings.
+- [Order book](https://docs.ownit.xyz/platform/order-book.md): Bids, asks, spread, and depth, and how to read them when placing a limit order.
+- [Order panel](https://docs.ownit.xyz/platform/order-panel.md): Every control on the order panel, the figures it shows before you submit, and the four-control Lite mode ticket.
+- [Orders, positions, and history](https://docs.ownit.xyz/platform/orders.md): Working orders, open positions, and the two history tables.
+- [Account summary](https://docs.ownit.xyz/platform/account-summary.md): The numbers that describe the account: equity, target, and breach on the top bar, and the margin panel beside the Prop rules.
+- [Verification](https://docs.ownit.xyz/platform/verification.md): Open the on-chain record for a trade, order, account event, or payout with View on Explorer.
+- [Prop trading](https://docs.ownit.xyz/trading/prop-trading.md): The model: pay a fee, pass an evaluation, trade a funded simulated account, earn a reward from the simulated profit.
+- [Prop rules panel](https://docs.ownit.xyz/trading/prop-rules.md): The panel on the trading screen that shows profit target, max daily loss, and max loss as used / limit.
+- [What “on-chain” means](https://docs.ownit.xyz/trading/what-on-chain-means.md)
+- [24/7 markets](https://docs.ownit.xyz/trading/24-7-markets.md): Perpetual markets on OWNIT trade around the clock, and the rules run around the clock with them.
+- [Perps and CFDs](https://docs.ownit.xyz/trading/perps-and-cfds.md): Perpetual futures versus CFDs: funding instead of swaps, an order book instead of a broker, 24/7 instead of sessions.
+- [Evaluation risk management](https://docs.ownit.xyz/trading/challenge-risk-management.md): Sizing a position against From breach: targets, breach levels, open positions, and TP/SL at account and trade level.
+- [Claim a funded account](https://docs.ownit.xyz/trading/funding.md): What you need before claiming, what resets, what stays, and when payouts open.
+- [Entry price and P&L](https://docs.ownit.xyz/trading/entry-price-and-pnl.md): Entry price, unrealized and realized P&L, and which of them the loss limits use.
+- [Take profit and stop loss (TP/SL)](https://docs.ownit.xyz/trading/take-profit-and-stop-losses.md): What TP and SL do, how to attach them, and how they differ from the account's breach level.
+- [Order types](https://docs.ownit.xyz/trading/order-types.md): Market and limit orders, with the fee each one pays.
+- [Margining](https://docs.ownit.xyz/trading/margining.md): Margin: the equity held against a position, and what happens when it runs out.
+- [Leverage](https://docs.ownit.xyz/trading/leverage.md): Leverage set by market, and what a 1% move does at each level.
+- [Trading lifecycle](https://docs.ownit.xyz/trading/trading-lifecycle.md): Order → Position → Closed trade, and which widget shows each stage.
+- [Markets](https://docs.ownit.xyz/resources/markets.md): The markets supported on OWNIT, the information available for each market, and how you can trade them 24/7.
+- [Fees](https://docs.ownit.xyz/resources/fees.md): The evaluation fee, simulated trading fees by asset class, funding, and what is free.
+- [Rulebook](https://docs.ownit.xyz/resources/rulebook.md): Every rule for the evaluation and the funded account.
+- [Glossary](https://docs.ownit.xyz/appendix/glossary.md): Clear definitions for the trading, prop trading, and market-infrastructure terms used throughout the documentation.
+- [Bug reports](https://docs.ownit.xyz/resources/bug-reports.md): Where to report bugs and unexpected platform behavior.
+- [Smart contract](https://docs.ownit.xyz/appendix/smart-contract.md)
+- [Trading conduct](https://docs.ownit.xyz/appendix/trading-conduct.md)
+- [Who can join OWNIT](https://docs.ownit.xyz/appendix/who-can-join.md)
+- [Privacy policy](https://docs.ownit.xyz/appendix/privacy-policy.md): Privacy policy for OWNIT.
+- [Terms of use](https://docs.ownit.xyz/appendix/terms-of-use.md): Terms of use for OWNIT.
+
+
+This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

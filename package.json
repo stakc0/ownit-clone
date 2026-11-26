@@ -1,0 +1,10 @@
+{
+  "name": "ownit-clone",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static reference capture of ownit.xyz",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "serve": "python3 -m http.server 4173"
+  }
+}

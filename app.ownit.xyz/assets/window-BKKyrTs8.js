@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./rolldown-runtime-C_s2cVnS.js";var n=t({default:()=>i}),r,i;function a(){return(a=e((()=>{r=()=>typeof window<`u`?window:{localStorage:{getItem:e=>null,setItem:(e,t)=>{},removeItem:e=>{},clear:()=>{},key:e=>null,length:0},location:{hostname:``}},i=r()})))()}export{a as n,n as r,i as t};

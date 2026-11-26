@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-C_s2cVnS.js";import{t}from"./react-C6QjaLV_.js";import{t as n}from"./compiler-runtime-Be6ff14i.js";function r(e,t){let n=(0,i.c)(2),r=(0,a.useId)(),s;return n[0]===r?s=n[1]:(s=r.replace(o,``),n[0]=r,n[1]=s),`${e}-${t??s}`}var i,a,o;function s(){return(s=e((()=>{i=n(),a=t(),o=/:/g})))()}export{r as n,s as t};

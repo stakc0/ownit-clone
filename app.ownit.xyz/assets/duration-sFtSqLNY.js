@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-C_s2cVnS.js";var t;function n(){return(n=e((()=>{t={SECOND:1e3,MINUTE:6e4,HOUR:36e5,DAY:864e5}})))()}export{n,t};
