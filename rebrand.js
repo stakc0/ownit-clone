@@ -44,7 +44,7 @@
 
     // The captured Framer footer renders its wordmark as an inline SVG,
     // so the normal image replacement above cannot reach it.
-    document.querySelectorAll('svg[aria-label="OWNIT"], svg[aria-label="Ownit"]').forEach((svg) => {
+    document.querySelectorAll('[data-framer-name="Wordmark Wrap"] svg[role="img"], svg[aria-label="OWNIT"], svg[aria-label="Ownit"]').forEach((svg) => {
       const img = document.createElement("img");
       img.src = brand.logoUrl;
       img.alt = `${brand.name || "Brand"} logo`;
@@ -144,6 +144,12 @@
 
   const apply = () => {
     applyText(document.body);
+    document.querySelectorAll("[aria-label], [title], [alt]").forEach((el) => {
+      for (const attr of ["aria-label", "title", "alt"]) {
+        const value = el.getAttribute(attr);
+        if (value && /ownit/i.test(value)) el.setAttribute(attr, value.replace(/ownit/gi, brand.name || "FUNDID"));
+      }
+    });
     applyLogo();
     normalizeAccentColors();
     loadMemecoins();
