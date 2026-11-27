@@ -1,1 +1,1 @@
-import{n as e}from"./rolldown-runtime-C_s2cVnS.js";function t(e){return{meta:[{title:`${e}${r}${n}`}]}}var n,r;function i(){return(i=e((()=>{n=`OWNIT`,r=` · `})))()}export{t as i,n,i as r,r as t};
+import{n as e}from"./rolldown-runtime-C_s2cVnS.js";function t(e){return{meta:[{title:`${e}${r}${n}`}]}}var n,r;function i(){return(i=e((()=>{n=`FUNDID`,r=` · `})))()}export{t as i,n,i as r,r as t};
