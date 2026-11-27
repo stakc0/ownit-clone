@@ -75,6 +75,21 @@
 
   const fallbackMemecoins = ["BONK", "WIF", "POPCAT", "MOTHER", "BOME", "PONKE", "MEW", "FWOG", "GOAT", "PNUT", "GIGA", "MUMU"];
 
+  const ensureMemecoinStrip = () => {
+    const heading = [...document.querySelectorAll('[data-framer-name="Headline"]')]
+      .find((node) => (node.textContent || "").includes("HOW FUNDID WORKS"));
+    const section = heading?.closest('[data-framer-name="Showcase Section"]');
+    if (!section || document.getElementById("fundid-market-strip")) return;
+    const strip = document.createElement("div");
+    strip.id = "fundid-market-strip";
+    strip.innerHTML = `
+      <span style="flex:none;font-family:var(--font-geist-mono,ui-monospace,SFMono-Regular,Menlo,monospace);font-size:11px;line-height:16px;letter-spacing:.06em;text-transform:uppercase;color:rgba(232,232,230,.75)">100+ MEMECOINS</span>
+      <div style="flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent)">
+        <div class="lps-track" style="display:flex;width:max-content;animation:lps-marquee 36s linear infinite"></div>
+      </div>`;
+    section.insertBefore(strip, section.firstElementChild);
+  };
+
   const renderMemecoinTicker = (coins, force = false) => {
     document.querySelectorAll(".lps-track").forEach((track) => {
       if (track.dataset.fundidMemecoins === "true" && !force) return;
@@ -90,6 +105,7 @@
   };
 
   const loadMemecoins = () => {
+    ensureMemecoinStrip();
     const fallback = fallbackMemecoins.map((symbol) => ({ symbol }));
     renderMemecoinTicker(fallback);
     if (window.__fundidMemecoinsLoading) return;
@@ -145,6 +161,8 @@
     [data-brand] img:hover { transform: scale(1.04); filter: drop-shadow(0 0 14px color-mix(in srgb, var(--brand-accent) 45%, transparent)); }
     [data-brand] svg[aria-label="OWNIT"] + img, [data-brand] img[alt$=" logo"] { cursor: pointer !important; }
     [data-brand] img[alt$=" logo"]:hover { filter: drop-shadow(0 0 14px var(--brand-accent, #52dfa7)) !important; }
+    /* Re-tint captured blue/purple artwork without changing the monochrome layout. */
+    [data-brand] img[src*="framerusercontent.com/images/"], [data-brand] video { filter: hue-rotate(-65deg) saturate(1.08); }
     [data-brand] button:hover, [data-brand] a:hover { border-color: var(--brand-accent, #52dfa7); }
     [data-brand] ::selection { background: var(--brand-accent, #52dfa7); color: #04110b; }
   `;
