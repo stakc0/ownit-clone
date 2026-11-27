@@ -73,6 +73,51 @@
     });
   };
 
+  const fallbackMemecoins = ["BONK", "WIF", "POPCAT", "MOTHER", "BOME", "PONKE", "MEW", "FWOG", "GOAT", "PNUT", "GIGA", "MUMU"];
+
+  const renderMemecoinTicker = (coins, force = false) => {
+    document.querySelectorAll(".lps-track").forEach((track) => {
+      if (track.dataset.fundidMemecoins === "true" && !force) return;
+      const items = coins.map(({ symbol, icon }) => `
+        <span style="display:flex;align-items:center;gap:6px;font-family:var(--font-geist-mono,ui-monospace,SFMono-Regular,Menlo,monospace);font-size:11px;line-height:16px;letter-spacing:.06em;color:rgba(232,232,230,.75)">
+          ${icon ? `<img src="${icon}" alt="" width="16" height="16" loading="lazy" style="border-radius:50%;display:block;flex:none;object-fit:cover">` : ""}${symbol}
+        </span>`).join("");
+      const row = `<div style="display:flex;flex:none;gap:16px;padding-right:16px">${items}</div>`;
+      track.innerHTML = row + row;
+      track.dataset.fundidMemecoins = "true";
+      track.style.animationPlayState = "running";
+    });
+  };
+
+  const loadMemecoins = () => {
+    const fallback = fallbackMemecoins.map((symbol) => ({ symbol }));
+    renderMemecoinTicker(fallback);
+    if (window.__fundidMemecoinsLoading) return;
+    window.__fundidMemecoinsLoading = true;
+    fetch("https://api.dexscreener.com/token-profiles/latest/v1")
+      .then((response) => response.ok ? response.json() : [])
+      .then((profiles) => (Array.isArray(profiles) ? profiles : [])
+        .filter((profile) => profile.chainId === "solana" && profile.tokenAddress && profile.icon)
+        .slice(0, 16))
+      .then((profiles) => Promise.all(profiles.map((profile) =>
+        fetch(`https://api.dexscreener.com/latest/dex/tokens/${profile.tokenAddress}`)
+          .then((response) => response.ok ? response.json() : null)
+          .then((data) => {
+            const pair = data?.pairs?.find((candidate) => candidate.chainId === "solana");
+            const address = profile.tokenAddress.toLowerCase();
+            const token = pair?.baseToken?.address?.toLowerCase() === address ? pair.baseToken :
+              pair?.quoteToken?.address?.toLowerCase() === address ? pair.quoteToken : pair?.baseToken;
+            return token?.symbol ? { symbol: token.symbol, icon: pair?.info?.imageUrl || profile.icon } : null;
+          })
+          .catch(() => null)
+      )))
+      .then((coins) => {
+        const fresh = coins.filter(Boolean).filter((coin, index, all) => all.findIndex((item) => item.symbol === coin.symbol) === index);
+        if (fresh.length >= 4) renderMemecoinTicker(fresh, true);
+      })
+      .catch(() => {});
+  };
+
   const hideDiscord = () => {
     document.querySelectorAll("a,button,[role=button]").forEach((el) => {
       const text = (el.textContent || "").toLowerCase();
@@ -85,6 +130,7 @@
     applyText(document.body);
     applyLogo();
     normalizeAccentColors();
+    loadMemecoins();
     removeWatermark();
     hideDiscord();
     document.body.dataset.brand = brand.shortName || brand.name || "brand";
