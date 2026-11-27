@@ -1,14 +1,14 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # 24/7 markets
 
-> Perpetual markets on OWNIT trade around the clock, and the rules run around the clock with them.
+> Perpetual markets on FUNDID trade around the clock, and the rules run around the clock with them.
 
-OWNIT markets are perpetual futures. They have no expiry and no session close, so positions can be opened, managed, and closed at any hour, including weekends.
+FUNDID markets are perpetual futures. They have no expiry and no session close, so positions can be opened, managed, and closed at any hour, including weekends.
 
-![OWNIT All markets: 216 perpetual markets across crypto, stocks, indices, commodities, and FX, listing BTC, ETH, SOL, HYPE, and other crypto pairs with type, leverage, mark price, 24h change, hourly funding, 24h volume, and open interest.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/markets.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=130f68f58c6ecdb45a0702aaaf24ae45)
+![FUNDID All markets: 216 perpetual markets across crypto, stocks, indices, commodities, and FX, listing BTC, ETH, SOL, HYPE, and other crypto pairs with type, leverage, mark price, 24h change, hourly funding, 24h volume, and open interest.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/markets.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=130f68f58c6ecdb45a0702aaaf24ae45)
 
 ### What 24/7 trading means
 
@@ -22,9 +22,9 @@ Liquidity is thinner at some hours: spreads widen and market orders slip more.
 
 A traditional future expires and settles. A perpetual does not. It stays open as long as the account meets its margin and rule requirements, so there is no reason for the market to stop.
 
-### What this means on OWNIT
+### What this means on FUNDID
 
-Every market on OWNIT is a perpetual futures contract: there's no expiry and nothing to roll over, and every market trades 24/7. Crypto, equities, commodities, indices, and FX all work the same way and use the same trading screen. What changes from market to market is the leverage cap and the maximum position size, shown in the Markets table.
+Every market on FUNDID is a perpetual futures contract: there's no expiry and nothing to roll over, and every market trades 24/7. Crypto, equities, commodities, indices, and FX all work the same way and use the same trading screen. What changes from market to market is the leverage cap and the maximum position size, shown in the Markets table.
 
 > [!NOTE]
 >

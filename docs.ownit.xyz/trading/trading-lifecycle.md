@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Trading lifecycle

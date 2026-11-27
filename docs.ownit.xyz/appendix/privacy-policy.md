@@ -1,24 +1,24 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Privacy policy
 
-> Privacy policy for OWNIT.
+> Privacy policy for FUNDID.
 
 Dated 14 September 2026.
 
-When taking part in the OWNIT Evaluation, the OWNIT Trader Program, or accessing our other services through our website ownit.xyz ("Website") (collectively "Services"), we collect, use, share and otherwise process personal data about you ("you").
+When taking part in the FUNDID Evaluation, the FUNDID Trader Program, or accessing our other services through our website fundid.fun ("Website") (collectively "Services"), we collect, use, share and otherwise process personal data about you ("you").
 
 The purpose of this Privacy Notice (the "Notice") is to provide you with more details about how we use your personal data. This Notice outlines, among others, information on who we are and how we process your personal data, the purposes for which personal data are collected and used, how long we use them, when they are shared with third parties, and what rights you have regarding your personal data.
 
 ## 1. Who are we and whom to contact?
 
-The OWNIT business model is operated by OWNIT.XYZ, a company established and existing under the laws of the Czech Republic, with its registered office at Purkyňova 2121/3, Nové Město, 110 00 Prague 1, Czech Republic, Identification No.: 298 04 892 ("OWNIT").
+The FUNDID business model is operated by FUNDID.XYZ, a company established and existing under the laws of the Czech Republic, with its registered office at Purkyňova 2121/3, Nové Město, 110 00 Prague 1, Czech Republic, Identification No.: 298 04 892 ("FUNDID").
 
-OWNIT further in this Notice referred also as "we".
+FUNDID further in this Notice referred also as "we".
 
-For any queries regarding the processing of your personal data, or to exercise your rights or raise a complaint regardless of the stage you are at, please contact us at [support@ownit.xyz](mailto:support@ownit.xyz).
+For any queries regarding the processing of your personal data, or to exercise your rights or raise a complaint regardless of the stage you are at, please contact us at [support@fundid.fun](mailto:support@fundid.fun).
 
 Please note that prior to resolving your request, you may be asked to verify your identity.
 
@@ -30,20 +30,20 @@ Depending on the Services you access, we may process the following information a
 
 * **Identification and contact data:** crypto wallet address, email address, name and surname, telephone number, postal address, date of birth, or tax identification number.
 * **Login credentials:** login credentials such as username and password to the User Area as well as for accessing demo accounts on a trading platform.
-* Documents and information gathered during applicable identity verification processes, including sanctions screening of crypto wallet addresses, and during Know Your Customer (KYC) and Know Your Business (KYB) procedures if you participate in the OWNIT Trader Program (e.g. liveness checks).
-* Payment data, including payment method details (e.g. crypto wallet information), payment transactions overview including dates and amounts related to the OWNIT Evaluation and rewards under the OWNIT Account.
+* Documents and information gathered during applicable identity verification processes, including sanctions screening of crypto wallet addresses, and during Know Your Customer (KYC) and Know Your Business (KYB) procedures if you participate in the FUNDID Trader Program (e.g. liveness checks).
+* Payment data, including payment method details (e.g. crypto wallet information), payment transactions overview including dates and amounts related to the FUNDID Evaluation and rewards under the FUNDID Account.
 * Tax information necessary for reporting to local tax authorities (e.g., W-9 or W-8 forms, or equivalent local tax forms).
 * Records of any communication between you and us, including inquiries, support tickets, complaints, and dispute resolution records.
 * Your device data, such as IP address, device type, operating system, or browser used.
 * Website usage data, including date, time and duration of visit, country of access, browsing history, and overview of the various functionalities accessed.
 * Any other data related to the operation and maintenance of the Website, User Area, and internal systems.
-* Information related to your use of Services, such as an overview of all purchases, your access and use of the Services including your performance during the OWNIT Evaluation, your participation in the OWNIT Trader Program and OWNIT Account, which includes information on your simulated trades, orders, positions, balances, and performance metrics, as well as records of your adherence to our requirements.
+* Information related to your use of Services, such as an overview of all purchases, your access and use of the Services including your performance during the FUNDID Evaluation, your participation in the FUNDID Trader Program and FUNDID Account, which includes information on your simulated trades, orders, positions, balances, and performance metrics, as well as records of your adherence to our requirements.
 * Data from social network operators if you link your social networking accounts to your User Area profile on the website (username, profile picture, email address associated with the account).
 * Other information you may disclose or may be required to be disclosed to us during the duration of your relationship with us.
 
 The above information may be collected from various sources. Most often, it will be provided directly by you or generated by your use of the Services. However, we may also collect information related to you from third parties, such as during any sanctions screening, KYC/KYB processes where we perform various checks, or from payment service providers.
 
-We may also share your personal data with our OWNIT Group affiliates.
+We may also share your personal data with our FUNDID Group affiliates.
 
 ## 3. How we use your personal data
 
@@ -55,17 +55,17 @@ In order to access and use most of our Services, you need to register on the Web
 
 ### Provision of Services
 
-We will process your personal data to enable you to access and use our Services, including the OWNIT Evaluation and OWNIT Account, and to provide you with access to various tools, applications, and support, and to carry out simulated trades.
+We will process your personal data to enable you to access and use our Services, including the FUNDID Evaluation and FUNDID Account, and to provide you with access to various tools, applications, and support, and to carry out simulated trades.
 
 We monitor your performance and adherence to our contractual obligations, including the Trading Objectives, Risk Management Rules, and Forbidden Trading Practices.
 
 ### Payment Administration
 
-To administer payments for the OWNIT Evaluation as well as process refunds (if applicable). If you participate in the OWNIT Trader Program, we also need to calculate and process rewards, issue invoices, and comply with tax reporting obligations.
+To administer payments for the FUNDID Evaluation as well as process refunds (if applicable). If you participate in the FUNDID Trader Program, we also need to calculate and process rewards, issue invoices, and comply with tax reporting obligations.
 
 ### Identity verification
 
-Whenever you are accessing the Services, we need to verify your identity and eligibility for the Services and that you are not subject to relevant international sanctions. For the OWNIT Evaluation, we perform sanctions screening of your crypto wallet address. If you progress to the OWNIT Trader Program, you may be asked to undergo additional know your customer (KYC) or know your business (KYB) procedures. This verification is essential for us to properly provide Services and comply with applicable laws.
+Whenever you are accessing the Services, we need to verify your identity and eligibility for the Services and that you are not subject to relevant international sanctions. For the FUNDID Evaluation, we perform sanctions screening of your crypto wallet address. If you progress to the FUNDID Trader Program, you may be asked to undergo additional know your customer (KYC) or know your business (KYB) procedures. This verification is essential for us to properly provide Services and comply with applicable laws.
 
 ### Customer support and relationship management
 
@@ -149,7 +149,7 @@ We retain personal data only for as long as necessary to achieve the purposes de
 
 ## 7. Your privacy rights
 
-You can exercise your rights by sending a request to us via email at [support@ownit.xyz](mailto:support@ownit.xyz) or using the contact details in Section 1 of this Notice. Please be specific in your request to help us assist you efficiently. We respond to inquiries within 30 days. While we are committed to honoring your requests, these rights are not absolute and may be subject to legal limitations. Your rights may include:
+You can exercise your rights by sending a request to us via email at [support@fundid.fun](mailto:support@fundid.fun) or using the contact details in Section 1 of this Notice. Please be specific in your request to help us assist you efficiently. We respond to inquiries within 30 days. While we are committed to honoring your requests, these rights are not absolute and may be subject to legal limitations. Your rights may include:
 
 * **Right of access:** Request confirmation as to whether your personal data are being processed and obtain further details such as the categories of sources from which the personal data is collected, the business or commercial purpose for collecting, selling, or sharing personal data, the categories of third parties to whom we disclose personal data, and the specific pieces of personal data we have collected about you.
 * **Right to rectification:** If we process your personal data inaccurately, you can notify us, and we will rectify the inaccurate personal data without undue delay. You will be able to edit some of your personal data yourself via your profile on the Website.

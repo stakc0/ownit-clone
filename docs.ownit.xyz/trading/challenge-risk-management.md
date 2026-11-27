@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Evaluation risk management
@@ -34,7 +34,7 @@ Both trigger on mark price, not last price, so a brief spike on the chart may no
 
 From breach \$2,400. A \$50,000 position with a 1% stop risks \$500 and leaves \$1,900. A \$200,000 position with the same stop risks \$2,000, and one slipped fill breaches.
 
-> [card] [Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+> [card] [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 >
 > How max loss, max daily loss, and profit target are measured, with a \$100,000 example.
 

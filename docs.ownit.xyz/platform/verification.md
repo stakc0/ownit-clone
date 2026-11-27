@@ -1,18 +1,18 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Verification
 
 > Open the on-chain record for a trade, order, account event, or payout with View on Explorer.
 
-**View on Explorer** opens the Solana record for a trade, order, account event, or payout. The record exists outside OWNIT; anyone with the link can read it.
+**View on Explorer** opens the Solana record for a trade, order, account event, or payout. The record exists outside FUNDID; anyone with the link can read it.
 
 1. Open the trade, order, event, or payout.
 2. Select **View on Explorer**, or scan the QR code where one is shown.
 3. Compare the explorer record with what the interface shows.
 
-![OWNIT closed BTC-USD long at 5x: net P\&L, execution, fees, timeline, the trades behind it, and View all on explorer.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/verification.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=98826820dc79dac9bf48f2c19c2649e4)
+![FUNDID closed BTC-USD long at 5x: net P\&L, execution, fees, timeline, the trades behind it, and View all on explorer.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/verification.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=98826820dc79dac9bf48f2c19c2649e4)
 
 ### What you are verifying
 
@@ -20,7 +20,7 @@ That the activity the interface shows has a matching record on-chain: account cr
 
 ### Why on-chain verification matters
 
-Most platforms ask you to trust the numbers on their screen. An explorer record can be checked outside OWNIT. Use it to:
+Most platforms ask you to trust the numbers on their screen. An explorer record can be checked outside FUNDID. Use it to:
 
 * confirm an activity was recorded
 * review an account's history

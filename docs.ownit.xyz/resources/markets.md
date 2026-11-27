@@ -1,10 +1,10 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Markets
 
-> The markets supported on OWNIT, the information available for each market, and how you can trade them 24/7.
+> The markets supported on FUNDID, the information available for each market, and how you can trade them 24/7.
 
 > [tab] All
 >
@@ -246,7 +246,7 @@ Every market supports one or both margin modes:
 | Commodities (3) | `COPPER` `NATGAS` `PLATINUM` |
 | FX (3) | `EUR` `GBP` `JPY` |
 
-For what each mode means, see [Margining](https://docs.ownit.xyz/trading/margining.md).
+For what each mode means, see [Margining](https://www.fundid.fun/docs/trading/margining.md).
 
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

@@ -1,18 +1,18 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Fees
 
 > The evaluation fee, simulated trading fees by asset class, funding, and what is free.
 
-One fee is paid to OWNIT; it's the evaluation fee. Trading and funding fees are simulated and come off your account balance, to reflect real trading costs. OWNIT does not collect them.
+One fee is paid to FUNDID; it's the evaluation fee. Trading and funding fees are simulated and come off your account balance, to reflect real trading costs. FUNDID does not collect them.
 
 ## Fee structure
 
 | Fee | Paid from | Rate | Applies to |
 | - | - | - | - |
-| Evaluation fee | You, at purchase | By tier; see [Choose an evaluation](https://docs.ownit.xyz/getting-started/choosing-a-challenge.md) | Once, at purchase. Refunded for the first account qualifying for a payout |
+| Evaluation fee | You, at purchase | By tier; see [Choose an evaluation](https://www.fundid.fun/docs/getting-started/choosing-a-challenge.md) | Once, at purchase. Refunded for the first account qualifying for a payout |
 | Maker | account balance | By asset class, see below | Limit orders that rest on the book, including reduce-only limit orders that close a position |
 | Taker | account balance | By asset class, see below | Market orders, trigger orders, and limit orders that cross the spread |
 | Funding | account balance | Varies by market, hourly | Open positions only for one hour or more |
@@ -73,7 +73,7 @@ The current rate for each market is the 1H Funding column on the Markets screen.
 
 | Item | Cost |
 | - | - |
-| Paying the evaluation fee | None from OWNIT; Solana network fee when you send USDC |
+| Paying the evaluation fee | None from FUNDID; Solana network fee when you send USDC |
 | Payouts | None; network fee sponsored |
 | Inactivity | None |
 | Data, platform, monthly | None |
@@ -97,7 +97,7 @@ The current rate for each market is the 1H Funding column on the Markets screen.
 >
 > Close before the hour, or hold no position across it.
 
-Leverage is a separate limit: [Leverage](https://docs.ownit.xyz/trading/leverage.md). Rates are Hyperliquid's and can change; the Order panel shows the current fee before you confirm.
+Leverage is a separate limit: [Leverage](https://www.fundid.fun/docs/trading/leverage.md). Rates are Hyperliquid's and can change; the Order panel shows the current fee before you confirm.
 
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

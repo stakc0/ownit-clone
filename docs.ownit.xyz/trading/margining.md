@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Margining
@@ -33,11 +33,11 @@ Every position uses one of two margin modes, chosen in the Order panel before yo
 
 **Isolated margin.** The position has its own margin, set when you open it, and only that margin supports it. If the position is liquidated, only that margin is lost. Your other positions and your remaining margin are not affected.
 
-Most markets offer both modes. Some equities and ETFs, three commodities, and all FX pairs are Isolated only, so Cross can't be selected on them. See the full list in [Markets](https://docs.ownit.xyz/resources/markets.md#margin-modes).
+Most markets offer both modes. Some equities and ETFs, three commodities, and all FX pairs are Isolated only, so Cross can't be selected on them. See the full list in [Markets](https://www.fundid.fun/docs/resources/markets.md#margin-modes).
 
 Margin mode changes how a position is liquidated, not the loss limits. Max daily loss and max loss are checked against equity in both modes, so an isolated position can be far from its liquidation price and still take the account to a breach.
 
-> [card] [Leverage](https://docs.ownit.xyz/trading/leverage.md)
+> [card] [Leverage](https://www.fundid.fun/docs/trading/leverage.md)
 >
 > The cap per market and what a 1% move does at each level.
 

@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Charts
@@ -8,7 +8,7 @@
 
 The chart shows candles, volume, the current price line, and your buy and sell markers for the selected market. Intervals: 1s, 1m, 5m, 15m, 30m, 1h, 4h, 1d, 1w. **Fullscreen** expands it.
 
-![OWNIT trading terminal with the chart highlighted: BTC-PERP candlesticks and volume, drawing toolbar, interval and indicator controls, buy and sell markers, and the open position's entry line.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/charts.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=22386ae2f0bf56d1d03d81bc724c7684)
+![FUNDID trading terminal with the chart highlighted: BTC-PERP candlesticks and volume, drawing toolbar, interval and indicator controls, buy and sell markers, and the open position's entry line.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/charts.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=22386ae2f0bf56d1d03d81bc724c7684)
 
 ## Customize the chart
 
@@ -59,7 +59,7 @@ Theme, mood, accent color, P\&L colors, and font size apply to the whole trading
 
 Changes apply as you pick them.
 
-![OWNIT Appearance menu, opened from the account menu: theme, mood, accent, and P\&L color options.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/customization.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=b5ac92f53ea560e35cc5fdfe9d80a0f7)
+![FUNDID Appearance menu, opened from the account menu: theme, mood, accent, and P\&L color options.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/customization.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=b5ac92f53ea560e35cc5fdfe9d80a0f7)
 
 | Setting | Options |
 | - | - |

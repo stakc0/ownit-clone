@@ -1,8 +1,8 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
-# Why OWNIT
+# Why FUNDID
 
 > Funded simulated accounts allocated on trading skill: why the evaluation exists and what it changes for a trader.
 
@@ -10,11 +10,11 @@
 >
 > A 3% month on a \$100 account is \$3; on a \$100,000 account it is \$3,000. The trading is identical. The account size behind it is not.
 
-![3% gain, same skill, different account size: a \$100 account and a \$100,000 OWNIT account drawn side by side, the returns growing to \$3 and \$3,000.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/skill-capital.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=40a90953f12005456b5f8c4afd6d6200)
+![3% gain, same skill, different account size: a \$100 account and a \$100,000 FUNDID account drawn side by side, the returns growing to \$3 and \$3,000.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/skill-capital.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=40a90953f12005456b5f8c4afd6d6200)
 
-OWNIT's answer is funded simulated accounts allocated on trading skill. Pass the evaluation, trade a funded simulated account, earn a reward of 90% of your simulated profit, paid in USDC. What you earn scales with how you trade, not with what you saved.
+FUNDID's answer is funded simulated accounts allocated on trading skill. Pass the evaluation, trade a funded simulated account, earn a reward of 90% of your simulated profit, paid in USDC. What you earn scales with how you trade, not with what you saved.
 
-### Choose OWNIT
+### Choose FUNDID
 
 > [card] Scale account size
 >
@@ -38,13 +38,13 @@ OWNIT's answer is funded simulated accounts allocated on trading skill. Pass the
 
 > [card] Public order book
 >
-> OWNIT takes prices for your simulated trades from Hyperliquid's public order book. Every order and cancellation on it is visible on-chain, not priced inside a closed broker system.
+> FUNDID takes prices for your simulated trades from Hyperliquid's public order book. Every order and cancellation on it is visible on-chain, not priced inside a closed broker system.
 
 ### Bridging prop trading and modern markets
 
-Prop traders know evaluations, limits, targets, and funded accounts, but not on-chain markets. Crypto traders know 24/7 order books, but not evaluations. OWNIT gives each side the other half without a learning curve first.
+Prop traders know evaluations, limits, targets, and funded accounts, but not on-chain markets. Crypto traders know 24/7 order books, but not evaluations. FUNDID gives each side the other half without a learning curve first.
 
-![OWNIT trading terminal for a \$100k evaluation: BTC-USD chart with an open BTC long, order book, order panel, positions, and prop rules in one workspace.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/ownit-trading-desk.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=f49c4792cb14855c0a9020704a637287)
+![FUNDID trading terminal for a \$100k evaluation: BTC-USD chart with an open BTC long, order book, order panel, positions, and prop rules in one workspace.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/ownit-trading-desk.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=f49c4792cb14855c0a9020704a637287)
 
 ### Discipline matters
 
@@ -52,11 +52,11 @@ Sustainable trading depends on more than a single profitable day. Consistency, r
 
 ### Where to go next
 
-> [card] [Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+> [card] [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 >
 > The two loss limits, the profit target, and the Best day rule, with a worked example.
 
-> [card] [Choose an evaluation](https://docs.ownit.xyz/getting-started/choosing-a-challenge.md)
+> [card] [Choose an evaluation](https://www.fundid.fun/docs/getting-started/choosing-a-challenge.md)
 >
 > The objectives, the account sizes, and the fees.
 

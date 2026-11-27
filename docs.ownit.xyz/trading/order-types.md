@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Order types
@@ -44,7 +44,7 @@ Average fill $60,005
 
 Limit orders do not slip past their limit. Stop loss and take profit orders fill as market orders and can slip.
 
-> [card] [Fees](https://docs.ownit.xyz/resources/fees.md)
+> [card] [Fees](https://www.fundid.fun/docs/resources/fees.md)
 >
 > Maker and taker rates, funding, worked examples, and what is free.
 

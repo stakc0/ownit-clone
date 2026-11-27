@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Prop trading
@@ -30,13 +30,13 @@ Trading your own \$100,000 puts \$100,000 at risk. Trading an evaluation puts th
 
 ### Risk rules are part of the evaluation
 
-An evaluation account has one profit target and two loss limit floors, and the loss limits remain the same on your funded account. The trading terminal and Desk on the OWNIT app give you clear, easy access to your trading objectives for accurate tracking.
+An evaluation account has one profit target and two loss limit floors, and the loss limits remain the same on your funded account. The trading terminal and Desk on the FUNDID app give you clear, easy access to your trading objectives for accurate tracking.
 
-### Prop trading on OWNIT
+### Prop trading on FUNDID
 
 For full transparency, we price your simulated orders against Hyperliquid's live on-chain order book. Accounts, trades, and payouts are recorded on-chain on the Solana network, so the record exists outside the firm's records and removes any possibility of manipulation.
 
-> [card] [Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+> [card] [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 >
 > How max loss, max daily loss, and profit target are measured, with a \$100,000 example.
 

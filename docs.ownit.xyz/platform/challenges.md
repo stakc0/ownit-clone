@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Evaluations
@@ -11,26 +11,26 @@ An evaluation is an account with a profit target and two loss limits. Reach the 
 01
 Purchase
 Pick a size. The rules are fixed at purchase.
-[Set up an account](https://docs.ownit.xyz/getting-started/account-set-up.md)
+[Set up an account](https://www.fundid.fun/docs/getting-started/account-set-up.md)
 
 02
 Evaluation
 Reach the target inside the two limits while respecting the best day rule.
-[Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+[Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 
 03
 Funded
 No target. Same rules stay.
-[Funding](https://docs.ownit.xyz/trading/funding.md)
+[Funding](https://www.fundid.fun/docs/trading/funding.md)
 
 04
 Payout
 Request a payout from \$20.
-[Payouts](https://docs.ownit.xyz/platform/payouts.md)
+[Payouts](https://www.fundid.fun/docs/platform/payouts.md)
 
 Breach
 If your equity breaches a max daily loss or max loss limit, all positions are closed; the account ends.
-[Equity, target, and breach](https://docs.ownit.xyz/platform/account-summary.md#equity-target-breach)
+[Equity, target, and breach](https://www.fundid.fun/docs/platform/account-summary.md#equity-target-breach)
 
 ### How evaluations work
 
@@ -40,7 +40,7 @@ The trading terminal keeps the evaluation in view while you trade:
 * **From breach:** how far equity can fall before the account hits a loss limit.
 * **Your active evaluation:** switch accounts from the account dropdown.
 
-> [card] [Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+> [card] [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 >
 > How max loss, max daily loss, and profit target are measured, with a \$100,000 example.
 

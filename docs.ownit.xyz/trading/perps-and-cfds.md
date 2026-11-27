@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Perps and CFDs
@@ -24,7 +24,7 @@ Perps trade every hour of every day. CFDs follow the broker's or the underlying 
 
 Leverage cuts both ways on both products.
 
-| | Perpetual futures (OWNIT) | CFDs |
+| | Perpetual futures (FUNDID) | CFDs |
 | - | - | - |
 | Counterparty | None: your trades are simulated | The broker |
 | Price | Live prices from Hyperliquid's public order book | Set by the broker |
@@ -33,7 +33,7 @@ Leverage cuts both ways on both products.
 | Hours | 24/7 | Broker or underlying market hours |
 | Liquidation rules | Published by the exchange | Broker policy |
 
-> [card] [Fees](https://docs.ownit.xyz/resources/fees.md)
+> [card] [Fees](https://www.fundid.fun/docs/resources/fees.md)
 >
 > Maker and taker rates, funding, worked examples, and what is free.
 

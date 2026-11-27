@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Account summary
@@ -18,7 +18,7 @@ Two distances matter: how far equity is from a breach, and how far it is from th
 
 ### Account summary panel
 
-![OWNIT trading terminal with Account Summary highlighted: margin ratio, equity, balance, unrealized P\&L, maintenance margin, and account leverage.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/account-summary.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=d241ce238391125d088259d9539d01e0)
+![FUNDID trading terminal with Account Summary highlighted: margin ratio, equity, balance, unrealized P\&L, maintenance margin, and account leverage.](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/account-summary.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=d241ce238391125d088259d9539d01e0)
 
 Each value and its definition:
 
@@ -29,7 +29,7 @@ Each value and its definition:
 * **Maintenance margin:** collateral needed to keep positions open.
 * **Account leverage:** total notional ÷ equity.
 
-> [card] [Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+> [card] [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 >
 > How max loss, max daily loss, and profit target are measured, with a \$100,000 example.
 

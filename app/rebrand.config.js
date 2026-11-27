@@ -15,6 +15,8 @@ window.OWNIT_BRAND = {
     "OWNIT.xyz": "FUNDID",
     "OWNIT.XYZ": "FUNDID",
     "OWNIT": "FUNDID",
+    "Ownit": "Fundid",
+    "ownit.xyz": "fundid.fun",
     "You trade. We fund it.": "Pass the evaluation. Earn real money.",
     "Get funded with up to $100K, and keep up to 90% of your profits in USDC.": "Pass your paper-trading evaluation for memecoins and earn real money from your edge.",
     "Get invite code": "Start evaluation",

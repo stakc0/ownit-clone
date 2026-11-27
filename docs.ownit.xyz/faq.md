@@ -1,16 +1,16 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # FAQ
 
-> Common questions on joining OWNIT, the evaluation rules, trading limits, funded accounts, payouts, and refunds.
+> Common questions on joining FUNDID, the evaluation rules, trading limits, funded accounts, payouts, and refunds.
 
 ## Getting started
 
-> [accordion] What is OWNIT and how does it work?
+> [accordion] What is FUNDID and how does it work?
 >
-> OWNIT is a prop trading platform. You pay a one-time fee for an evaluation, trade a defined account inside two loss limits, and reach a 10% profit target. Pass, and you claim a funded simulated account: no profit target, and a reward of 90% of the simulated profit.
+> FUNDID is a prop trading platform. You pay a one-time fee for an evaluation, trade a defined account inside two loss limits, and reach a 10% profit target. Pass, and you claim a funded simulated account: no profit target, and a reward of 90% of the simulated profit.
 >
 > The fee is the only money you put in, and it is refunded once, with the payout on the first evaluation you pass.
 >
@@ -22,21 +22,21 @@
 >
 > Simulated orders are priced against Hyperliquid's live on-chain order book. Accounts, trades, and payouts are recorded on-chain on the Solana network, so the record exists outside the firm.
 >
-> [Prop trading](https://docs.ownit.xyz/trading/prop-trading.md) · [Why OWNIT](https://docs.ownit.xyz/why-ownit.md)
+> [Prop trading](https://www.fundid.fun/docs/trading/prop-trading.md) · [Why FUNDID](https://www.fundid.fun/docs/why-ownit.md)
 
-> [accordion] Who can join OWNIT?
+> [accordion] Who can join FUNDID?
 >
-> OWNIT is open to traders worldwide: no qualifications, licenses, or trading history are required, and beginners are welcome.
+> FUNDID is open to traders worldwide: no qualifications, licenses, or trading history are required, and beginners are welcome.
 >
-> Some regions are restricted. The full country list and the EEA route are in [Who can join OWNIT](https://docs.ownit.xyz/appendix/who-can-join.md).
+> Some regions are restricted. The full country list and the EEA route are in [Who can join FUNDID](https://www.fundid.fun/docs/appendix/who-can-join.md).
 
 > [accordion] Do I need to complete KYC?
 >
 > No. Know your customer (KYC) checks are not required to buy an evaluation, trade it, or take a payout.
 >
-> OWNIT may still ask you to verify your identity in individual cases, and this can change in the future.
+> FUNDID may still ask you to verify your identity in individual cases, and this can change in the future.
 
-> [accordion] Which OWNIT evaluation should I choose?
+> [accordion] Which FUNDID evaluation should I choose?
 >
 > There is one evaluation and it is one step. The objectives are identical at every size, and every size trades the same 98 markets. Only the account size and the fee change, so the only choice is the size that fits the positions you already trade.
 >
@@ -48,25 +48,25 @@
 > | \$50,000 | \$449 | \$55,000 | \$46,000 |
 > | \$100,000 | \$749 | \$110,000 | \$92,000 |
 >
-> Sizes, fees, and the market list change from time to time. For the current figures, check [Choose an evaluation](https://docs.ownit.xyz/getting-started/choosing-a-challenge.md) and [Markets](https://docs.ownit.xyz/resources/markets.md).
+> Sizes, fees, and the market list change from time to time. For the current figures, check [Choose an evaluation](https://www.fundid.fun/docs/getting-started/choosing-a-challenge.md) and [Markets](https://www.fundid.fun/docs/resources/markets.md).
 
-> [accordion] How do I get the OWNIT phone app?
+> [accordion] How do I get the FUNDID phone app?
 >
-> OWNIT is not in the App Store or Google Play yet. You get it from your phone's browser in three steps: log in, add it to your home screen, and open it as a web app.
+> FUNDID is not in the App Store or Google Play yet. You get it from your phone's browser in three steps: log in, add it to your home screen, and open it as a web app.
 >
 > **1. Log in on your phone**
 >
-> Open **app.ownit.xyz** on your phone and log in with the method you signed up with.
+> Open **app.fundid.fun** on your phone and log in with the method you signed up with.
 >
 > Signed up with a wallet? You don't need it on your phone. Link Google, Apple, or a passkey to the same account first:
 >
 > 1. On your computer, open **Settings > Profile**.
 > 2. Under **Login methods**, select **Connect** next to Google, Apple, or Passkey.
-> 3. On your phone, log in at **app.ownit.xyz** with that method.
+> 3. On your phone, log in at **app.fundid.fun** with that method.
 >
-> ![Logging in on your phone: open Settings > Profile on desktop, click Connect next to Google, Apple, or Passkey under Login methods, then log in with that method at app.ownit.xyz on your phone](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/faq-log-in-on-phone.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=cfd6c9b3bb1640229a2c907779cce127)
+> ![Logging in on your phone: open Settings > Profile on desktop, click Connect next to Google, Apple, or Passkey under Login methods, then log in with that method at app.fundid.fun on your phone](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/faq-log-in-on-phone.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=cfd6c9b3bb1640229a2c907779cce127)
 >
-> **2. Add OWNIT to your home screen**
+> **2. Add FUNDID to your home screen**
 >
 > **iPhone (Safari or Chrome)**
 >
@@ -74,21 +74,21 @@
 > 2. Scroll down and tap **Add to Home Screen**.
 > 3. Make sure the **Open as Web App** toggle is on, then tap **Add**.
 >
-> ![Adding OWNIT to the iPhone Home Screen in Safari: tap Share, tap Add to Home Screen, keep Open as Web App on and tap Add](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/faq-add-to-home-screen-iphone.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=fe80f396bde9be0ed7eae0ad64f3998a)
+> ![Adding FUNDID to the iPhone Home Screen in Safari: tap Share, tap Add to Home Screen, keep Open as Web App on and tap Add](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/faq-add-to-home-screen-iphone.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=fe80f396bde9be0ed7eae0ad64f3998a)
 >
 > **Android (Chrome)**
 >
 > 1. Tap the **⋮** menu, top right.
 > 2. Tap **Install and create shortcut**. On some phones it reads **Add to Home screen** or **Install app**.
-> 3. Tap **Install**, not **Create shortcut**. A shortcut opens OWNIT inside Chrome instead of as its own app.
+> 3. Tap **Install**, not **Create shortcut**. A shortcut opens FUNDID inside Chrome instead of as its own app.
 >
-> ![Adding OWNIT to the Android home screen in Chrome: tap the three-dot menu, tap Install and create shortcut, tap Install](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/faq-add-to-home-screen-android.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=f2cdc2b5fe11d95bcaf1e6b2f67f2aea)
+> ![Adding FUNDID to the Android home screen in Chrome: tap the three-dot menu, tap Install and create shortcut, tap Install](https://mintcdn.com/ownit/FLeMfUbvc5OpunqA/images/faq-add-to-home-screen-android.webp?fit=max\&auto=format\&n=FLeMfUbvc5OpunqA\&q=85\&s=f2cdc2b5fe11d95bcaf1e6b2f67f2aea)
 >
-> **3. Open the OWNIT web app**
+> **3. Open the FUNDID web app**
 >
-> Tap OWNIT on your home screen. It opens as a web app without the browser bar, with the same login, accounts, and rules as on desktop. There is nothing to download and nothing to update.
+> Tap FUNDID on your home screen. It opens as a web app without the browser bar, with the same login, accounts, and rules as on desktop. There is nothing to download and nothing to update.
 >
-> [Set up an account](https://docs.ownit.xyz/getting-started/account-set-up.md)
+> [Set up an account](https://www.fundid.fun/docs/getting-started/account-set-up.md)
 
 ## Evaluation rules
 
@@ -103,7 +103,7 @@
 > | Max loss | Do not lose more than 8% of your starting balance. Static, checked on equity |
 > | Best day | Your best day must be ≤ 50% of the sum of your profitable days before you can claim funding |
 >
-> Worked through on a \$100,000 account: [Rulebook](https://docs.ownit.xyz/resources/rulebook.md).
+> Worked through on a \$100,000 account: [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md).
 
 > [accordion] What is the difference between max daily loss and max loss?
 >
@@ -123,7 +123,7 @@
 >
 > The number to watch while a position is open is From breach: equity minus whichever floor is nearer. At zero, the account breaches. After several losing days the daily floor can sit below the max floor, and then the max floor is the nearer one.
 >
-> [Rulebook](https://docs.ownit.xyz/resources/rulebook.md) · [Account summary](https://docs.ownit.xyz/platform/account-summary.md)
+> [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md) · [Account summary](https://www.fundid.fun/docs/platform/account-summary.md)
 
 > [accordion] What is the best day rule?
 >
@@ -143,7 +143,7 @@
 >
 > The readout on the Desk shows where you stand.
 >
-> [Rulebook](https://docs.ownit.xyz/resources/rulebook.md) · [Desk](https://docs.ownit.xyz/platform/desk.md)
+> [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md) · [Desk](https://www.fundid.fun/docs/platform/desk.md)
 
 > [accordion] What happens if I breach my evaluation?
 >
@@ -163,7 +163,7 @@
 >
 > The same applies on a funded account.
 >
-> [Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+> [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 
 ## Trading rules
 
@@ -181,15 +181,15 @@
 >
 > Because these are perpetuals rather than the underlying, you trade equities and commodities around the clock, priced from the same 24/7 book as crypto, with no expiry and nothing to roll over.
 >
-> Each market carries its own leverage cap and its own maximum notional size. Both are on the [Markets](https://docs.ownit.xyz/resources/markets.md) table and next to the symbol on the trading screen.
+> Each market carries its own leverage cap and its own maximum notional size. Both are on the [Markets](https://www.fundid.fun/docs/resources/markets.md) table and next to the symbol on the trading screen.
 >
-> [Markets](https://docs.ownit.xyz/resources/markets.md) · [Perps and CFDs](https://docs.ownit.xyz/trading/perps-and-cfds.md)
+> [Markets](https://www.fundid.fun/docs/resources/markets.md) · [Perps and CFDs](https://www.fundid.fun/docs/trading/perps-and-cfds.md)
 
 > [accordion] Can I trade during news events and hold positions overnight or over the weekend?
 >
 > Yes to all three. None of them is restricted.
 >
-> | Rule | On OWNIT |
+> | Rule | On FUNDID |
 > | - | - |
 > | News trading | Allowed |
 > | Weekend or overnight holding | Allowed |
@@ -197,7 +197,7 @@
 > | Stop loss | Not required |
 > | Strategy | Any: scalping, swing |
 >
-> OWNIT markets are perpetual futures. They have no expiry and no session close, so there is no overnight swap and nothing to roll over. Positions can be opened, managed, and closed at any hour, weekends included.
+> FUNDID markets are perpetual futures. They have no expiry and no session close, so there is no overnight swap and nothing to roll over. Positions can be opened, managed, and closed at any hour, weekends included.
 >
 > > [!WARNING]
 > >
@@ -205,7 +205,7 @@
 >
 > Holding costs funding: an hourly payment between longs and shorts, charged at each hour boundary.
 >
-> [24/7 markets](https://docs.ownit.xyz/trading/24-7-markets.md) · [Fees](https://docs.ownit.xyz/resources/fees.md)
+> [24/7 markets](https://www.fundid.fun/docs/trading/24-7-markets.md) · [Fees](https://www.fundid.fun/docs/resources/fees.md)
 
 > [accordion] What leverage and position limits apply?
 >
@@ -217,9 +217,9 @@
 > | Most equities and ETFs | 3x |
 > | Everything else | 2x |
 >
-> These caps apply during private beta. Leverage will open up progressively as OWNIT comes out of beta.
+> These caps apply during private beta. Leverage will open up progressively as FUNDID comes out of beta.
 >
-> [Leverage](https://docs.ownit.xyz/trading/leverage.md) · [Margining](https://docs.ownit.xyz/trading/margining.md)
+> [Leverage](https://www.fundid.fun/docs/trading/leverage.md) · [Margining](https://www.fundid.fun/docs/trading/margining.md)
 
 > [accordion] Which trading practices are prohibited?
 >
@@ -235,7 +235,7 @@
 >
 > Knowing where the line is, and staying on the right side of it, is your responsibility.
 >
-> [Trading conduct](https://docs.ownit.xyz/appendix/trading-conduct.md) · [Terms of use](https://docs.ownit.xyz/appendix/terms-of-use.md)
+> [Trading conduct](https://www.fundid.fun/docs/appendix/trading-conduct.md) · [Terms of use](https://www.fundid.fun/docs/appendix/terms-of-use.md)
 
 > [accordion] Can I use bots or automated trading?
 >
@@ -245,7 +245,7 @@
 >
 > The account stays yours alone. One person per account, no sharing access, and no one else trading it on your behalf.
 >
-> [Trading conduct](https://docs.ownit.xyz/appendix/trading-conduct.md)
+> [Trading conduct](https://www.fundid.fun/docs/appendix/trading-conduct.md)
 
 ## Funded account and payouts
 
@@ -267,7 +267,7 @@
 > >
 > > The funded account is active as soon as you claim. Payouts open from \$20 of profit.
 >
-> [Claim a funded account](https://docs.ownit.xyz/trading/funding.md)
+> [Claim a funded account](https://www.fundid.fun/docs/trading/funding.md)
 
 > [accordion] Which rules apply once I am funded?
 >
@@ -284,7 +284,7 @@
 >
 > After a payout, balance and equity return to the starting balance and the objectives reset with it.
 >
-> [Rulebook](https://docs.ownit.xyz/resources/rulebook.md)
+> [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md)
 
 > [accordion] What reward do I receive and how do payouts work?
 >
@@ -311,13 +311,13 @@
 > >
 > > On-chain transfers cannot be reversed. Check the address before you confirm.
 >
-> [Payouts](https://docs.ownit.xyz/platform/payouts.md)
+> [Payouts](https://www.fundid.fun/docs/platform/payouts.md)
 
 ## Payments and refunds
 
 > [accordion] What fees do I pay?
 >
-> One fee is paid to OWNIT; it's the evaluation fee. Trading and funding fees are simulated and come off your account balance, to reflect real trading costs. OWNIT does not collect them.
+> One fee is paid to FUNDID; it's the evaluation fee. Trading and funding fees are simulated and come off your account balance, to reflect real trading costs. FUNDID does not collect them.
 >
 > | Fee | Paid from | Applies to |
 > | - | - | - |
@@ -342,7 +342,7 @@
 > >
 > > Trading fees come off balance and equity on every fill, so they count toward the max daily loss and the max loss.
 >
-> [Fees](https://docs.ownit.xyz/resources/fees.md)
+> [Fees](https://www.fundid.fun/docs/resources/fees.md)
 
 > [accordion] How can I pay for an evaluation?
 >
@@ -356,9 +356,9 @@
 >
 > Before you confirm, you review the order summary, the Terms & Conditions, and the Risk Disclosure. When the payment arrives your evaluation is active, and the summary shows the transaction on Solscan.
 >
-> [Set up an account](https://docs.ownit.xyz/getting-started/account-set-up.md) · [Fees](https://docs.ownit.xyz/resources/fees.md)
+> [Set up an account](https://www.fundid.fun/docs/getting-started/account-set-up.md) · [Fees](https://www.fundid.fun/docs/resources/fees.md)
 
-> [accordion] What is OWNIT's refund policy?
+> [accordion] What is FUNDID's refund policy?
 >
 > Two refunds. Neither needs a ticket.
 >
@@ -371,7 +371,7 @@
 >
 > The fee refund is claimed once, on the first payout of your first funded account. It does not count against your reward. The fee is held against passing, not spent.
 >
-> [Refunds](https://docs.ownit.xyz/resources/rulebook.md#refunds) · [Terms of use](https://docs.ownit.xyz/appendix/terms-of-use.md)
+> [Refunds](https://www.fundid.fun/docs/resources/rulebook.md#refunds) · [Terms of use](https://www.fundid.fun/docs/appendix/terms-of-use.md)
 
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.

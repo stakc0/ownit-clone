@@ -1,22 +1,22 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Terms of use
 
-> Terms of use for OWNIT.
+> Terms of use for FUNDID.
 
-**OWNIT EVALUATION TERMS AND CONDITIONS**
+**FUNDID EVALUATION TERMS AND CONDITIONS**
 
 LAST UPDATED ON 7 SEPTEMBER 2026
 
-We are OWNIT.XYZ s.r.o., a company established and existing under the laws of the Czech Republic, with its registered office at Purkyňova 2121/3, Nové Město, 110 00 Prague 1, Czech Republic, Identification No.: 298 04 892 ("**we**" or "**OWNIT**").
+We are FUNDID.XYZ s.r.o., a company established and existing under the laws of the Czech Republic, with its registered office at Purkyňova 2121/3, Nové Město, 110 00 Prague 1, Czech Republic, Identification No.: 298 04 892 ("**we**" or "**FUNDID**").
 
-Our mission is to provide you with the education and tools necessary to develop skills required to be a successful trader. We have developed our ‘OWNIT Evaluation’ and the rest of our services with this goal in mind.
+Our mission is to provide you with the education and tools necessary to develop skills required to be a successful trader. We have developed our ‘FUNDID Evaluation’ and the rest of our services with this goal in mind.
 
-You should read this document carefully. These OWNIT Evaluation Terms and Conditions (the "**Terms**") govern the provision of, and access to, our ‘OWNIT Evaluation’ as well as analytical instruments, educational materials and other services which we will enable you to access through the website [ownit.xyz](https://ownit.xyz/) (the "**Website**") and which are further described in Clause 5 (*Our services*) (together, the “**Services**”). The OWNIT Evaluation Accounts are accounts for simulated trading. The activity you engage in when you submit simulated trades in your OWNIT Evaluation Account is not trading in real financial instruments.
+You should read this document carefully. These FUNDID Evaluation Terms and Conditions (the "**Terms**") govern the provision of, and access to, our ‘FUNDID Evaluation’ as well as analytical instruments, educational materials and other services which we will enable you to access through the website [fundid.fun](https://fundid.fun/) (the "**Website**") and which are further described in Clause 5 (*Our services*) (together, the “**Services**”). The FUNDID Evaluation Accounts are accounts for simulated trading. The activity you engage in when you submit simulated trades in your FUNDID Evaluation Account is not trading in real financial instruments.
 
-After you register on the Website you may order the OWNIT Evaluation and other Services as available (each an "**Order**"). When we confirm your Order a contract between you and us is concluded (each an "**Agreement**" and together the "**Agreements**"). These Terms, together with the confirmed Order, constitute the Agreement. Your agreement to these Terms is evidenced by you ticking the statement that you have read and agree with the OWNIT Evaluation Terms and Conditions when completing the Order. If you enter into an Agreement on behalf of a legal entity, you represent that you have the authority to bind that legal entity to the Agreement and, in such event, “you” and “your” will refer and apply to that company or other legal entity.
+After you register on the Website you may order the FUNDID Evaluation and other Services as available (each an "**Order**"). When we confirm your Order a contract between you and us is concluded (each an "**Agreement**" and together the "**Agreements**"). These Terms, together with the confirmed Order, constitute the Agreement. Your agreement to these Terms is evidenced by you ticking the statement that you have read and agree with the FUNDID Evaluation Terms and Conditions when completing the Order. If you enter into an Agreement on behalf of a legal entity, you represent that you have the authority to bind that legal entity to the Agreement and, in such event, “you” and “your” will refer and apply to that company or other legal entity.
 
 Definitions of terms and abbreviations used in these Terms can be found in Clause 20 (*Definitions and interpretation*).
 
@@ -24,11 +24,11 @@ Definitions of terms and abbreviations used in these Terms can be found in Claus
 
 1.1	You are only eligible to access the Services if:
 
-1.1.1	you are a natural person at least eighteen (18) years of age and not subject to restrictions based on your nationality or residency, as determined by the specific rules of each Restricted Jurisdiction and further detailed [here](https://docs.ownit.xyz/appendix/who-can-join.md) on the Website; or
+1.1.1	you are a natural person at least eighteen (18) years of age and not subject to restrictions based on your nationality or residency, as determined by the specific rules of each Restricted Jurisdiction and further detailed [here](https://www.fundid.fun/docs/appendix/who-can-join.md) on the Website; or
 
 1.1.2	you are a legal entity and are not established or incorporated and do not have a registered office or place of business in a Restricted Jurisdiction and excluding company trusts established in any jurisdiction, provided that the beneficial owner is eligible to access the Services in accordance with Clause 1.1.1 in their individual capacity as well,
 
-and you are not subject to relevant international sanctions, in particular you are not included on sanctions lists of the European Union, the Office of Foreign Assets Control, the United Nations or the Czech Republic, you do not have a criminal record related to financial crime or terrorism, and you meet our "know your customer" or "know your business" requirements summarised [here](https://docs.ownit.xyz/faq.md).
+and you are not subject to relevant international sanctions, in particular you are not included on sanctions lists of the European Union, the Office of Foreign Assets Control, the United Nations or the Czech Republic, you do not have a criminal record related to financial crime or terrorism, and you meet our "know your customer" or "know your business" requirements summarised [here](https://www.fundid.fun/docs/faq.md).
 
 1.2	If you provide a business identification number, tax registration number or similar information, or if you state that you are a legal entity, you will not be considered a Consumer for the purposes of these Terms and when using the Services for the entire duration of the Agreement.
 
@@ -50,7 +50,7 @@ and you are not subject to relevant international sanctions, in particular you a
 
 3.1	You can make an Order after registering to create your user interface on the Website (the "**User Area**"). During registration, login credentials for access to the User Area (the "**Profile Credentials**") will be created by (i) filling out the registration form or (ii) utilising your third-party user profile as available. The Profile Credentials will enable you to access further Services and you are responsible for their protection and for protection of access to the Services consistently with Clauses 4 (*User Area and Trading Platform*) and 7.2.
 
-3.2	When completing an Order you select the amount of simulated capital (the "**Initial Simulated Capital**"). Unless there is a particular limitation invoked on you, the Initial Simulated Capital then determines the parameters which you must fulfil under the specific Order so that the Trading Objectives of the OWNIT Evaluation under such Order are fulfilled. The Initial Simulated Capital you select also applies to the subsequent OWNIT Account (see Clause 6 (*OWNIT Trader Program*)). Once you select the Initial Simulated Capital, you may not change it for that Order. More information on the Initial Simulated Capital and applicable objectives is available on the Website [here](https://docs.ownit.xyz/getting-started/choosing-a-challenge.md).
+3.2	When completing an Order you select the amount of simulated capital (the "**Initial Simulated Capital**"). Unless there is a particular limitation invoked on you, the Initial Simulated Capital then determines the parameters which you must fulfil under the specific Order so that the Trading Objectives of the FUNDID Evaluation under such Order are fulfilled. The Initial Simulated Capital you select also applies to the subsequent FUNDID Account (see Clause 6 (*FUNDID Trader Program*)). Once you select the Initial Simulated Capital, you may not change it for that Order. More information on the Initial Simulated Capital and applicable objectives is available on the Website [here](https://www.fundid.fun/docs/getting-started/choosing-a-challenge.md).
 
 3.3	Data entered in the Order form can be reviewed and amended until you make the Order. The Order is finalised and binding with payment obligation by submitting the Order form.
 
@@ -58,21 +58,21 @@ and you are not subject to relevant international sanctions, in particular you a
 
 ***Fees and payment conditions***
 
-3.5	The fee for the OWNIT Evaluation (the "**OWNIT Evaluation Fee**") varies according to the Initial Simulated Capital you select when completing the Order. More information on the OWNIT Evaluation Fee is available on the Website [here](https://docs.ownit.xyz/getting-started/choosing-a-challenge.md).
+3.5	The fee for the FUNDID Evaluation (the "**FUNDID Evaluation Fee**") varies according to the Initial Simulated Capital you select when completing the Order. More information on the FUNDID Evaluation Fee is available on the Website [here](https://www.fundid.fun/docs/getting-started/choosing-a-challenge.md).
 
 3.6	Discounts and other benefits may not be combined, unless we expressly stipulate otherwise.
 
-3.7	Payment of the OWNIT Evaluation Fee is made pursuant to individual Orders. The OWNIT Evaluation Fee is stated in USD but can be paid also in other currencies or cryptocurrencies listed on the Website. If you select any other currency than USD, the amount of OWNIT Evaluation Fee shall be converted by our rates. You acknowledge that if the payment is made in a currency other than the one you have chosen on the Website, the amount will be converted according to the exchange rates of your bank or payment services provider.
+3.7	Payment of the FUNDID Evaluation Fee is made pursuant to individual Orders. The FUNDID Evaluation Fee is stated in USD but can be paid also in other currencies or cryptocurrencies listed on the Website. If you select any other currency than USD, the amount of FUNDID Evaluation Fee shall be converted by our rates. You acknowledge that if the payment is made in a currency other than the one you have chosen on the Website, the amount will be converted according to the exchange rates of your bank or payment services provider.
 
-3.8	You can pay the OWNIT Evaluation Fee via payment means offered on the Website at the time of payment. The fee is considered paid when the required amount is credited to our account. If you do not pay the due amount on time, we are entitled to cancel your Order. You are responsible for all fees charged to you by us or the selected payment service provider (according to the valid price list of the payment service provider) in connection with the transaction and you must ensure that the OWNIT Evaluation Fee according to the individual Order is paid in full.
+3.8	You can pay the FUNDID Evaluation Fee via payment means offered on the Website at the time of payment. The fee is considered paid when the required amount is credited to our account. If you do not pay the due amount on time, we are entitled to cancel your Order. You are responsible for all fees charged to you by us or the selected payment service provider (according to the valid price list of the payment service provider) in connection with the transaction and you must ensure that the FUNDID Evaluation Fee according to the individual Order is paid in full.
 
-3.9	The OWNIT Evaluation Fee is inclusive of value added tax (VAT) or sales tax that we are obliged to pay or withhold with respect to the receipt of the OWNIT Evaluation Fee in accordance with applicable tax laws and regulations. Nevertheless, you should consult your own tax advisor regarding what your tax obligations are in connection with the use of the Services in accordance with applicable laws and regulations. We have no responsibility for your personal or business tax liabilities.
+3.9	The FUNDID Evaluation Fee is inclusive of value added tax (VAT) or sales tax that we are obliged to pay or withhold with respect to the receipt of the FUNDID Evaluation Fee in accordance with applicable tax laws and regulations. Nevertheless, you should consult your own tax advisor regarding what your tax obligations are in connection with the use of the Services in accordance with applicable laws and regulations. We have no responsibility for your personal or business tax liabilities.
 
-3.10	You will be granted access to your OWNIT Evaluation on the Trading Platform after we receive the payment of the OWNIT Evaluation Fee or without undue delay if no payment is required. Your invoice will be made available in the User Area within the time period set out by applicable law, usually up to fourteen (14) calendar days.
+3.10	You will be granted access to your FUNDID Evaluation on the Trading Platform after we receive the payment of the FUNDID Evaluation Fee or without undue delay if no payment is required. Your invoice will be made available in the User Area within the time period set out by applicable law, usually up to fourteen (14) calendar days.
 
 3.11	In case we adopted measures to prevent you from using our services in the past and have now agreed to lift these measures, we may require you to pay our related expenses.
 
-3.12	Unless expressly agreed otherwise, once paid, you are not entitled to a refund of the OWNIT Evaluation Fee under any circumstances.
+3.12	Unless expressly agreed otherwise, once paid, you are not entitled to a refund of the FUNDID Evaluation Fee under any circumstances.
 
 ***Number of Orders***
 
@@ -102,7 +102,7 @@ and you are not subject to relevant international sanctions, in particular you a
 
 4.7	The Services may be temporarily unavailable due to, among other things, maintenance and upgrades. You are obliged to regularly follow our updates available [here](https://x.com/ownit_xyz/) regarding maintenance, holidays and other developments impacting trading hours and availability of the Services. We generally release updates weekly or as needed in case of urgent matters.
 
-4.8	In order to use the Services, you must possess appropriate technical equipment and software, including third-party software, at your own risk and expense. A limited license to certain software is provided by us or a member of the OWNIT Group (see Clause 8 (*Use of the Website, Services and other Content*)). The Services are compatible and interoperable with technical and software equipment normally used with services of this type. The Website is accessible from the most commonly used web browsers. Internet access, purchase of the equipment, and purchase of the web browser and its updates are at your own risk and expense. We do not warrant or guarantee that the Services will be compatible with any specific equipment or software.
+4.8	In order to use the Services, you must possess appropriate technical equipment and software, including third-party software, at your own risk and expense. A limited license to certain software is provided by us or a member of the FUNDID Group (see Clause 8 (*Use of the Website, Services and other Content*)). The Services are compatible and interoperable with technical and software equipment normally used with services of this type. The Website is accessible from the most commonly used web browsers. Internet access, purchase of the equipment, and purchase of the web browser and its updates are at your own risk and expense. We do not warrant or guarantee that the Services will be compatible with any specific equipment or software.
 
 4.9	The operators of any third-party software, applications or programs which you use to access the Services are persons or entities distinct from us and such third parties' own terms and conditions and privacy policies will apply when you use their services and products. Before you make an Order, you should read such terms and conditions and privacy policies. By using a Trading Platform or other third-party software, you agree to those third-party terms and conditions. We will have no responsibility or liability to you in connection with your use of, or interaction with, any third-party software including a Trading Platform.
 
@@ -118,13 +118,13 @@ and you are not subject to relevant international sanctions, in particular you a
 
 5.3.2	the amount shown as capital in your simulated account at any point is simulated in nature, does not represent any deposit of funds and has no monetary value;
 
-5.3.3	you will not be paid any remuneration or profits based on the results of your Simulated Trading in the OWNIT Evaluation; and
+5.3.3	you will not be paid any remuneration or profits based on the results of your Simulated Trading in the FUNDID Evaluation; and
 
 5.3.4	to make your Simulated Trading as realistic as possible, we will apply estimated trading costs such as commissions and fees and factor these into your profit and loss calculations.
 
 This includes, among others, the currency conversion adjustment: where the profit or loss of a position is denominated in a currency different from the simulated account’s denomination currency, a flat adjustment fee of 0.7% from the realised profit and loss at the moment the position is closed will be applied. The adjustment reduces a realised profit and increases a realised loss accordingly. The adjustment is applied only once the profit and loss is realised.
 
-5.4	You may participate in the Simulated Trading via the OWNIT Evaluation.
+5.4	You may participate in the Simulated Trading via the FUNDID Evaluation.
 
 5.5	As part of the Simulated Trading, you have access to the following services:
 
@@ -136,35 +136,35 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 5.6	We reserve the right to modify, change, replace, add, or remove any elements and functions of the Services at any time without being obliged to pay you any compensation.
 
-### 5.7 OWNIT Evaluation
+### 5.7 FUNDID Evaluation
 
-5.7.1	Passing the OWNIT Evaluation is a prerequisite to you applying for an OWNIT Account and becoming a participant of the OWNIT Trader Program (see Clause 6 (*OWNIT Trader Program*) for more information).
+5.7.1	Passing the FUNDID Evaluation is a prerequisite to you applying for an FUNDID Account and becoming a participant of the FUNDID Trader Program (see Clause 6 (*FUNDID Trader Program*) for more information).
 
-5.7.2	During the OWNIT Evaluation your performance is measured against the Trading Objectives.
+5.7.2	During the FUNDID Evaluation your performance is measured against the Trading Objectives.
 
-5.7.3	You activate the OWNIT Evaluation by opening the first simulated trade on the Trading Platform. If you do not activate the OWNIT Evaluation within thirty (30) calendar days of the date on which it was made available to you, your access to such OWNIT Evaluation will be suspended. You can request renewal of your access within six (6) months of the initial suspension, otherwise we will terminate the Agreement without any right to a refund of the OWNIT Evaluation Fee.
+5.7.3	You activate the FUNDID Evaluation by opening the first simulated trade on the Trading Platform. If you do not activate the FUNDID Evaluation within thirty (30) calendar days of the date on which it was made available to you, your access to such FUNDID Evaluation will be suspended. You can request renewal of your access within six (6) months of the initial suspension, otherwise we will terminate the Agreement without any right to a refund of the FUNDID Evaluation Fee.
 
-5.7.4	In order for you to successfully pass the OWNIT Evaluation, you must:
+5.7.4	In order for you to successfully pass the FUNDID Evaluation, you must:
 
-(a)	fulfil all of the Trading Objectives listed [here](https://docs.ownit.xyz/resources/rulebook.md);
+(a)	fulfil all of the Trading Objectives listed [here](https://www.fundid.fun/docs/resources/rulebook.md);
 
-(b)	not violate these Terms, in particular the rules of Simulated Trading (see Clause 7 (*Rules of Simulated Trading*)) during the OWNIT Evaluation; and
+(b)	not violate these Terms, in particular the rules of Simulated Trading (see Clause 7 (*Rules of Simulated Trading*)) during the FUNDID Evaluation; and
 
-(c)	procure that the aggregate amount of the Initial Simulated Capital on all accounts held by you or parties affiliated with you, individually or in combination, (i) on all accounts with us does not exceed USD 100,000, or (ii) does not exceed USD 400,000 on all accounts with us and members of the OWNIT Group.
+(c)	procure that the aggregate amount of the Initial Simulated Capital on all accounts held by you or parties affiliated with you, individually or in combination, (i) on all accounts with us does not exceed USD 100,000, or (ii) does not exceed USD 400,000 on all accounts with us and members of the FUNDID Group.
 
-5.7.5	We have no obligation to evaluate the OWNIT Evaluation if you have not closed all simulated trades and pending orders.
+5.7.5	We have no obligation to evaluate the FUNDID Evaluation if you have not closed all simulated trades and pending orders.
 
-5.7.6	Once we evaluate the OWNIT Evaluation as successful, we will recommend you as a candidate for the OWNIT Trader Program. This does not guarantee your acceptance into the OWNIT Trader Program. For more information about becoming a participant of the OWNIT Trader Program see Clause 6 (*OWNIT Trader Program*).
+5.7.6	Once we evaluate the FUNDID Evaluation as successful, we will recommend you as a candidate for the FUNDID Trader Program. This does not guarantee your acceptance into the FUNDID Trader Program. For more information about becoming a participant of the FUNDID Trader Program see Clause 6 (*FUNDID Trader Program*).
 
-5.7.7	If any of the conditions under Clause 5.7.4 is breached, we will evaluate the OWNIT Evaluation as unsuccessful.
+5.7.7	If any of the conditions under Clause 5.7.4 is breached, we will evaluate the FUNDID Evaluation as unsuccessful.
 
-## 6. OWNIT Trader Program
+## 6. FUNDID Trader Program
 
-6.1	If you successfully complete the OWNIT Evaluation, we may offer you a contract to participate in the OWNIT Trader Program (the "**OWNIT Trader** **Program**") governed by the OWNIT Account Terms and Conditions whereby you gain access to the OWNIT Account and may receive a reward for the data you generate in your OWNIT Account.
+6.1	If you successfully complete the FUNDID Evaluation, we may offer you a contract to participate in the FUNDID Trader Program (the "**FUNDID Trader** **Program**") governed by the FUNDID Account Terms and Conditions whereby you gain access to the FUNDID Account and may receive a reward for the data you generate in your FUNDID Account.
 
-6.2	The offer may be time-limited. Successfully completing the OWNIT Evaluation does not guarantee your acceptance into the OWNIT Trader Program. The OWNIT Trader Program is governed by a separate agreement between you and us and you will be advised to read those documents carefully before agreeing to be bound by the terms and conditions.
+6.2	The offer may be time-limited. Successfully completing the FUNDID Evaluation does not guarantee your acceptance into the FUNDID Trader Program. The FUNDID Trader Program is governed by a separate agreement between you and us and you will be advised to read those documents carefully before agreeing to be bound by the terms and conditions.
 
-6.3	You agree that the OWNIT Trader Program may not be available to you in case (a) providing an account under this program would result in you exceeding USD 100,000 (or its equivalent in another currency) as the maximum total sum of the Initial Simulated Capital under all Agreements and the OWNIT Trader Program or (b) information provided for "know your customer", "know your business" or similar identification procedures was found to be incorrect, invalid, misleading or falsified. The total sum of the Initial Simulated Capital is calculated in aggregate per client, per strategy and per ultimate beneficial owner or executive of another client or legal entity.
+6.3	You agree that the FUNDID Trader Program may not be available to you in case (a) providing an account under this program would result in you exceeding USD 100,000 (or its equivalent in another currency) as the maximum total sum of the Initial Simulated Capital under all Agreements and the FUNDID Trader Program or (b) information provided for "know your customer", "know your business" or similar identification procedures was found to be incorrect, invalid, misleading or falsified. The total sum of the Initial Simulated Capital is calculated in aggregate per client, per strategy and per ultimate beneficial owner or executive of another client or legal entity.
 
 ## 7. Rules of Simulated Trading
 
@@ -172,15 +172,15 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 7.2	You agree that the Services are for your personal use only and that only you personally can access the Services and perform simulated trades. This means that you will not, in particular:
 
-7.2.1	allow access to Simulated Trading on any of your OWNIT Evaluation Accounts or data related thereto by any third party nor engage or cooperate with any third party in order to have such third party perform simulated trades for you or in coordination with you;
+7.2.1	allow access to Simulated Trading on any of your FUNDID Evaluation Accounts or data related thereto by any third party nor engage or cooperate with any third party in order to have such third party perform simulated trades for you or in coordination with you;
 
-7.2.2	access OWNIT Evaluation Accounts of any other person, simulated trade on behalf of any other person or in coordination with such person or perform any account management or similar services, where you agree to make simulated trades, operate or manage the OWNIT Evaluation Accounts on behalf of any other person, whether performed as a professional or otherwise; and
+7.2.2	access FUNDID Evaluation Accounts of any other person, simulated trade on behalf of any other person or in coordination with such person or perform any account management or similar services, where you agree to make simulated trades, operate or manage the FUNDID Evaluation Accounts on behalf of any other person, whether performed as a professional or otherwise; and
 
 7.2.3	if you are a legal entity, share access to the Services, including the Trading Platform, with your employees except members of top management or another body with the highest executive authority.
 
 ***Forbidden Trading Practices***
 
-7.3	You must not engage in any Simulated Trading which involves Forbidden Trading Practices. A list of Forbidden Trading Practices is available [here](https://docs.ownit.xyz/appendix/trading-conduct.md). You must familiarise yourself with the Forbidden Trading Practices. We reserve the right to determine, at our own discretion, whether certain simulated trades, practices, strategies, or situations qualify as or fall within a Forbidden Trading Practice. We may update the list of Forbidden Trading Practices from time to time. We may also impose restrictions on the use of the Trading Platform from time to time if we reasonably suspect that your Simulated Trading involves a Forbidden Trading Practice.
+7.3	You must not engage in any Simulated Trading which involves Forbidden Trading Practices. A list of Forbidden Trading Practices is available [here](https://www.fundid.fun/docs/appendix/trading-conduct.md). You must familiarise yourself with the Forbidden Trading Practices. We reserve the right to determine, at our own discretion, whether certain simulated trades, practices, strategies, or situations qualify as or fall within a Forbidden Trading Practice. We may update the list of Forbidden Trading Practices from time to time. We may also impose restrictions on the use of the Trading Platform from time to time if we reasonably suspect that your Simulated Trading involves a Forbidden Trading Practice.
 
 ***Risk Management Rules***
 
@@ -204,7 +204,7 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 7.6.3	immediately cancel all Services provided to you, including access to the User Area and the Trading Platform, and subsequently terminate any Agreements concluded with you with immediate effect pursuant to Clause 12.2.2;
 
-7.6.4	take applicable steps under the OWNIT Account Terms and Conditions in respect of any OWNIT Accounts you may have, including cancellation of all of your OWNIT Accounts or rewards thereunder and termination of the respective agreements;
+7.6.4	take applicable steps under the FUNDID Account Terms and Conditions in respect of any FUNDID Accounts you may have, including cancellation of all of your FUNDID Accounts or rewards thereunder and termination of the respective agreements;
 
 7.6.5	reduce the offered leverage on any or all your accounts/ simulated trades;
 
@@ -218,9 +218,9 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 7.7	We will endeavour to notify you of any action we take. However, we are not required to notify you before taking such action.
 
-7.8	If some or all Forbidden Trading Practices are executed on one or more of your OWNIT Evaluation Accounts, or accounts of various related customers, or by combining trading through OWNIT Evaluation Accounts and OWNIT Accounts, then we are entitled to cancel all Services and terminate all Agreements relating to all OWNIT Evaluation Accounts you have, with immediate effect, and apply other measures in Clause 7.6 in respect of all such involved accounts with us.
+7.8	If some or all Forbidden Trading Practices are executed on one or more of your FUNDID Evaluation Accounts, or accounts of various related customers, or by combining trading through FUNDID Evaluation Accounts and FUNDID Accounts, then we are entitled to cancel all Services and terminate all Agreements relating to all FUNDID Evaluation Accounts you have, with immediate effect, and apply other measures in Clause 7.6 in respect of all such involved accounts with us.
 
-7.9	We are not obliged to provide you with any compensation if we take any action against you in accordance with this Clause 7 (*Rules of Simulated Trading*). You are also not entitled to any refund of the OWNIT Evaluation Fee. In addition, we may adopt measures to prevent you from using our services in the future.
+7.9	We are not obliged to provide you with any compensation if we take any action against you in accordance with this Clause 7 (*Rules of Simulated Trading*). You are also not entitled to any refund of the FUNDID Evaluation Fee. In addition, we may adopt measures to prevent you from using our services in the future.
 
 ## 8. Use of the Website, Services and other Content
 
@@ -264,7 +264,7 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 9.2.5	trading or other investment activities performed by you outside of your relationship with us, for example by using data or other information from the User Area, Trading Platform, or otherwise related to the Services in real trading on financial markets.
 
-9.3	In case our liability is inferred in connection with the operation of the Website or provision of the Services by a court or tribunal or any other public authority with competent jurisdiction over us, this liability will be limited to the amount corresponding to the OWNIT Evaluation Fee you have paid for the Services in connection with which you have incurred the loss.
+9.3	In case our liability is inferred in connection with the operation of the Website or provision of the Services by a court or tribunal or any other public authority with competent jurisdiction over us, this liability will be limited to the amount corresponding to the FUNDID Evaluation Fee you have paid for the Services in connection with which you have incurred the loss.
 
 9.4	Nothing in these Terms is intended to exclude, restrict or modify the application of any implied condition or warranty, any provision, the exercise of any right or remedy, or the imposition of any liability under the Czech consumer law provisions or any other statute where to do so would contravene that statute; or cause any provision of these Terms to be void.
 
@@ -278,13 +278,13 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 ## 11. Right to withdraw from the Agreement
 
-11.1	If you are a Consumer, you have the right to withdraw from the Agreement relating to an individual Order without giving a reason during a fourteen (14) calendar-day period following the execution of such Agreement. However, with respect to the OWNIT Evaluation, you may not withdraw from the Agreement after you start using the Service purchased under the respective Order. Therefore, your withdrawal right applies only before you open your first simulated trade on the Trading Platform and activate the OWNIT Evaluation purchased by such Order. Consequently, when you open the first simulated trade on the Trading Platform during the fourteen (14) calendar-day period following the execution of the Agreement, you thus express your consent that the Services under the particular Order are to be provided in full and will cause you to lose your right to withdraw from the Agreement. If you wish to retain your right to withdraw from the Agreement, please avoid opening your first simulated trade on the Trading Platform during the fourteen (14) calendar-day period after conclusion of the Agreement.
+11.1	If you are a Consumer, you have the right to withdraw from the Agreement relating to an individual Order without giving a reason during a fourteen (14) calendar-day period following the execution of such Agreement. However, with respect to the FUNDID Evaluation, you may not withdraw from the Agreement after you start using the Service purchased under the respective Order. Therefore, your withdrawal right applies only before you open your first simulated trade on the Trading Platform and activate the FUNDID Evaluation purchased by such Order. Consequently, when you open the first simulated trade on the Trading Platform during the fourteen (14) calendar-day period following the execution of the Agreement, you thus express your consent that the Services under the particular Order are to be provided in full and will cause you to lose your right to withdraw from the Agreement. If you wish to retain your right to withdraw from the Agreement, please avoid opening your first simulated trade on the Trading Platform during the fourteen (14) calendar-day period after conclusion of the Agreement.
 
-11.2	You must send the withdrawal from the Agreement to us by email within the specified time limit. You can use the template form available [here](mailto:support@ownit.xyz). We will confirm receipt of the form without undue delay. We will refund the OWNIT Evaluation Fee and any other payment you made to us in connection with the respective Order no later than fourteen (14) calendar days after withdrawal from the Agreement in the same manner in which you made the payment.
+11.2	You must send the withdrawal from the Agreement to us by email within the specified time limit. You can use the template form available [here](mailto:support@fundid.fun). We will confirm receipt of the form without undue delay. We will refund the FUNDID Evaluation Fee and any other payment you made to us in connection with the respective Order no later than fourteen (14) calendar days after withdrawal from the Agreement in the same manner in which you made the payment.
 
 ## 12. Duration and termination of the Agreement
 
-12.1	The Agreement is concluded for a definite period until the OWNIT Evaluation is successfully passed or failed in accordance with Clause 5 (*Our services*).
+12.1	The Agreement is concluded for a definite period until the FUNDID Evaluation is successfully passed or failed in accordance with Clause 5 (*Our services*).
 
 12.2	The Agreement may be terminated early in the following cases:
 
@@ -300,15 +300,15 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 (a)	if you do not meet the criteria set out in Clause 1 (*Eligible customers*);
 
-(b)	if you do not pay the OWNIT Evaluation Fee as set out in Clause 3 (*Order of Services*);
+(b)	if you do not pay the FUNDID Evaluation Fee as set out in Clause 3 (*Order of Services*);
 
 (c)	due to your inactivity as set out in Clause 5.7.3;
 
-(d)	if you breach the rules regarding personal use of the Services set out in Clause 7.2, including under the OWNIT Account Terms and Conditions, as determined by us before or during your participation in the OWNIT Trader Program;
+(d)	if you breach the rules regarding personal use of the Services set out in Clause 7.2, including under the FUNDID Account Terms and Conditions, as determined by us before or during your participation in the FUNDID Trader Program;
 
 (e)	if access to the User Area is terminated;
 
-(f)	if you engage in Forbidden Trading Practices as set out in Clauses 7.6 to 7.9, including on any OWNIT Account;
+(f)	if you engage in Forbidden Trading Practices as set out in Clauses 7.6 to 7.9, including on any FUNDID Account;
 
 (g)	if we determine, acting reasonably, that the provision of Services under the Agreement would adversely affect our ability to comply with our legal obligations or orders or decisions of any court, tribunal or public authority;
 
@@ -316,11 +316,11 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 (i)	as a result of a change to these Terms as set out in Clause 14 (*Changes to these Terms*).
 
-12.2.3	In addition, we reserve the right to terminate the Agreement with you in respect of an OWNIT Evaluation Account in case of your prolonged inactivity. Prolonged inactivity is when:
+12.2.3	In addition, we reserve the right to terminate the Agreement with you in respect of an FUNDID Evaluation Account in case of your prolonged inactivity. Prolonged inactivity is when:
 
 (a)	you do not open at least one simulated trade on the Trading Platform for a period of ninety (90) consecutive calendar days; or
 
-(b)	you maintain a loss in the OWNIT Evaluation Account in the amount between 8% and 10% (included) of the Initial Simulated Capital for a period longer than ninety (90) calendar days, whereas (i) performing simulated trades designed to circumvent this rule will be deemed to fulfil this condition and (ii) circumventing means performing simulated trades not consistent with your previous Simulated Trading pattern.
+(b)	you maintain a loss in the FUNDID Evaluation Account in the amount between 8% and 10% (included) of the Initial Simulated Capital for a period longer than ninety (90) calendar days, whereas (i) performing simulated trades designed to circumvent this rule will be deemed to fulfil this condition and (ii) circumventing means performing simulated trades not consistent with your previous Simulated Trading pattern.
 
 12.2.4	Either party may terminate the Agreement without cause by serving a written notice at least five (5) business days in advance on the other party.
 
@@ -332,11 +332,11 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 ## 13. Technical issues, defective performance and complaints
 
-13.1	If you encounter any technical issue or defect of the Services you agree to report it to us at your earliest convenience by using the forms available [here](https://docs.ownit.xyz/resources/bug-reports.md) or contacting us using the methods listed [here](mailto:support@ownit.xyz) with the account identified and a description of the issue including the date and time. In case you proceed to perform new simulated trades after observing a technical issue without receiving a response from our team, you may be deemed fully responsible for the outcome of such simulated trades, even if these were affected by the identified technical issue. You acknowledge that we use tools utilising artificial intelligence for various tasks related to the Services, including by our technical support team.
+13.1	If you encounter any technical issue or defect of the Services you agree to report it to us at your earliest convenience by using the forms available [here](https://www.fundid.fun/docs/resources/bug-reports.md) or contacting us using the methods listed [here](mailto:support@fundid.fun) with the account identified and a description of the issue including the date and time. In case you proceed to perform new simulated trades after observing a technical issue without receiving a response from our team, you may be deemed fully responsible for the outcome of such simulated trades, even if these were affected by the identified technical issue. You acknowledge that we use tools utilising artificial intelligence for various tasks related to the Services, including by our technical support team.
 
 13.2	If the Services do not correspond to what was agreed or the Services have not been provided to you, you can exercise your rights from defective performance. When exercising the rights from defective performance, you may only request that we remedy the defect or provide you with a reasonable discount. If the defect cannot be remedied, you can withdraw from each affected Agreement or claim a reasonable discount.
 
-13.3	If you have any complaints or suggestions, we will be happy to discuss them directly with you. You can file a complaint by sending an email to us. We will try to resolve any complaint you lodge as soon as possible, however no later than within thirty (30) calendar days, and we will confirm its receipt and settlement to you in writing. If we do not deal with the complaint in time, in case you are a Consumer who is an EU resident you have the right to withdraw from the relevant Agreement or claim a reasonable discount. Acting reasonably, we are entitled to stop providing any of the Services to you and to refuse any future provision of any Services if you lodge a complaint regarding the fee paid which we deem to be unjustifiable or if you dispute the OWNIT Evaluation Fee with your bank or payment service provider (for example through chargeback services, dispute services, or similar), on the basis of which an annulment, cancellation or refund of the fee or any part thereof is requested.
+13.3	If you have any complaints or suggestions, we will be happy to discuss them directly with you. You can file a complaint by sending an email to us. We will try to resolve any complaint you lodge as soon as possible, however no later than within thirty (30) calendar days, and we will confirm its receipt and settlement to you in writing. If we do not deal with the complaint in time, in case you are a Consumer who is an EU resident you have the right to withdraw from the relevant Agreement or claim a reasonable discount. Acting reasonably, we are entitled to stop providing any of the Services to you and to refuse any future provision of any Services if you lodge a complaint regarding the fee paid which we deem to be unjustifiable or if you dispute the FUNDID Evaluation Fee with your bank or payment service provider (for example through chargeback services, dispute services, or similar), on the basis of which an annulment, cancellation or refund of the fee or any part thereof is requested.
 
 ## 14. Changes to these Terms
 
@@ -358,11 +358,11 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 ## 15. Your personal information and Simulated Trading information
 
-15.1	When providing the Services we will process your personal data in accordance with the [Privacy Policy](https://docs.ownit.xyz/appendix/privacy-policy.md) which may be updated from time to time.
+15.1	When providing the Services we will process your personal data in accordance with the [Privacy Policy](https://www.fundid.fun/docs/appendix/privacy-policy.md) which may be updated from time to time.
 
 15.2	If you are a legal entity we may collect personal data with respect to your employees, officers or representatives from you. In such a case, you represent that you have authority to provide such information to us and have provided them with our Privacy Policy.
 
-15.3	You acknowledge that while providing the Services we have access to information about simulated trades that you perform on the Trading Platform. You consent to us sharing this information with other members of the OWNIT Group, and to us and other members of the OWNIT Group using this information including, without limitation, in connection with our or their trading in financial products or to improve our or their services, at our or their sole discretion, or processing and analysing this information, including by automated means. The information about simulated trades that you perform on the Trading Platform, which we share, use, process or analyse pursuant to the preceding sentence, is always anonymised. You agree that these activities may be performed automatically without any further consent or consultation on your part. You agree that you have no right or entitlement to any benefit in connection with the use of such data by us or another member of the OWNIT Group, and that we are not obliged to provide you with any information relating to our specific use of such information. Your consent survives the termination of the Agreement.
+15.3	You acknowledge that while providing the Services we have access to information about simulated trades that you perform on the Trading Platform. You consent to us sharing this information with other members of the FUNDID Group, and to us and other members of the FUNDID Group using this information including, without limitation, in connection with our or their trading in financial products or to improve our or their services, at our or their sole discretion, or processing and analysing this information, including by automated means. The information about simulated trades that you perform on the Trading Platform, which we share, use, process or analyse pursuant to the preceding sentence, is always anonymised. You agree that these activities may be performed automatically without any further consent or consultation on your part. You agree that you have no right or entitlement to any benefit in connection with the use of such data by us or another member of the FUNDID Group, and that we are not obliged to provide you with any information relating to our specific use of such information. Your consent survives the termination of the Agreement.
 
 15.4	The termination of the Agreement does not affect the processing and use of any personal data or Simulated Trading information obtained prior to termination.
 
@@ -380,7 +380,7 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 18.1	We will generally communicate with you, and give you notices in connection with the provision of the Services, electronically via the User Area or, where you have provided an email address with us, we may also use that email address. You may not change the email address or crypto wallet address after registration. You consent to us providing any notices or documents which we are required to provide to you under applicable law in this manner. Such communication is considered written communication and delivered when we have sent it to your registered email address or when it has been added to the User Area. You are responsible for ensuring that your email address is accessible to you for the purpose of receiving communications from us.
 
-18.2	Please use the methods listed [here](mailto:support@ownit.xyz) for all communication regarding this Agreement or the Services. In case of any technical issues or defects of the Services you may use the forms available [here](https://docs.ownit.xyz/resources/bug-reports.md). We will consider a notice or communication to be received when it is actually delivered to our designated email address or through the other specified communication forms.
+18.2	Please use the methods listed [here](mailto:support@fundid.fun) for all communication regarding this Agreement or the Services. In case of any technical issues or defects of the Services you may use the forms available [here](https://www.fundid.fun/docs/resources/bug-reports.md). We will consider a notice or communication to be received when it is actually delivered to our designated email address or through the other specified communication forms.
 
 ## 19. General
 
@@ -416,7 +416,7 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 "**Consumer**" means any natural person who is acting for purposes which are outside their trade, business, craft, or profession.
 
-"**Content**" means the Website and all the Services, including the User Area, their appearance and all applications, data, information, multimedia elements such as texts, drawings, graphics, design, icons, images, audio and video samples and other content that may form the Services, and includes any such content located on social networks of us or any other member of the OWNIT Group.
+"**Content**" means the Website and all the Services, including the User Area, their appearance and all applications, data, information, multimedia elements such as texts, drawings, graphics, design, icons, images, audio and video samples and other content that may form the Services, and includes any such content located on social networks of us or any other member of the FUNDID Group.
 
 "**Forbidden Trading Practices**" means trading practices, strategies or situations specified on the Website, as updated from time to time which are strictly forbidden while using our services and which are more detailed in Clause 7.3.
 
@@ -424,23 +424,23 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 "**Modification**" means our right to modify, change, replace, add, or remove any elements and functions of the Services at any time by an amendment to these Terms as set out in Clause 14 (*Changes to these Terms*).
 
-"**OWNIT Account**" means an account for Simulated Trading which relates to the OWNIT Trader Program provided by us.
+"**FUNDID Account**" means an account for Simulated Trading which relates to the FUNDID Trader Program provided by us.
 
-"**OWNIT Evaluation**" means the Service described in Clause 5.7 (*OWNIT* *Evaluation*).
+"**FUNDID Evaluation**" means the Service described in Clause 5.7 (*FUNDID* *Evaluation*).
 
-"**OWNIT Evaluation Account**" means the simulated trading account related to the OWNIT Evaluation.
+"**FUNDID Evaluation Account**" means the simulated trading account related to the FUNDID Evaluation.
 
-"**OWNIT Evaluation Fee**" means the fee for the OWNIT Evaluation which varies according to the Initial Simulated Capital.
+"**FUNDID Evaluation Fee**" means the fee for the FUNDID Evaluation which varies according to the Initial Simulated Capital.
 
-"**OWNIT Group**" means OWNIT and its affiliates.
+"**FUNDID Group**" means FUNDID and its affiliates.
 
-"**OWNIT Trader Program**" means the program offered by us governed by the OWNIT Account Terms and Conditions whereby you gain access to the OWNIT Account and may receive a reward for the data you generate in your OWNIT Account.
+"**FUNDID Trader Program**" means the program offered by us governed by the FUNDID Account Terms and Conditions whereby you gain access to the FUNDID Account and may receive a reward for the data you generate in your FUNDID Account.
 
-"**Order**" means an order of the OWNIT Evaluation and other Services which you make on the Website by completing and submitting the relevant form.
+"**Order**" means an order of the FUNDID Evaluation and other Services which you make on the Website by completing and submitting the relevant form.
 
 "**Profile Credentials**" means the login credentials for access to the User Area created during registration.
 
-"**Restricted Jurisdictions**" means the countries where we do not provide the Services and from which we do not accept citizens or residents as customers as determined by us at our discretion. The current list is available [here](https://docs.ownit.xyz/appendix/who-can-join.md) and may be updated from time to time.
+"**Restricted Jurisdictions**" means the countries where we do not provide the Services and from which we do not accept citizens or residents as customers as determined by us at our discretion. The current list is available [here](https://www.fundid.fun/docs/appendix/who-can-join.md) and may be updated from time to time.
 
 "**Risk Management Rules**" means good market standard rules and practices for trading on financial markets set out in Clauses 7.4 and 7.5.
 
@@ -450,17 +450,17 @@ This includes, among others, the currency conversion adjustment: where the profi
 
 "**Simulated Trading"** means activity that simulates trading on financial markets you perform on the Website, in which information and market data (price quotes) from real financial markets based on information obtained from our liquidity providers is used only to reproduce market conditions, no actual trading is taking place and there is no execution of trades in financial markets. Also referred to as ‘demo trading’ in marketing materials and the Website.
 
-"**Terms**" means these OWNIT Evaluation Terms and Conditions.
+"**Terms**" means these FUNDID Evaluation Terms and Conditions.
 
-"**Trading Objectives**" means the requirements that we set and that you must meet before you can pass the OWNIT Evaluation to become eligible as a participant of the OWNIT Trader Program. They are set out on the Website and may be updated from time to time.
+"**Trading Objectives**" means the requirements that we set and that you must meet before you can pass the FUNDID Evaluation to become eligible as a participant of the FUNDID Trader Program. They are set out on the Website and may be updated from time to time.
 
 "**Trading Platform**" means an electronic interface provided by a third party in which you perform the Simulated Trading.
 
 **"User Area"** means the user interface located on the Website. Also referred to as the ‘Client Area’ in marketing materials and the Website.
 
-"**we**" means OWNIT.
+"**we**" means FUNDID.
 
-"**Website**" means the website [ownit.xyz](https://ownit.xyz/).
+"**Website**" means the website [fundid.fun](https://fundid.fun/).
 
 20.2	If we use a currency in these Terms, the equivalent in a different currency applies as well.
 

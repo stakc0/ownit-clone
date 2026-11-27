@@ -1,14 +1,14 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Start trading
 
 > Pick a market, place an order, and manage the position from Orders, Positions, and Trade History.
 
-You need an active evaluation. If you do not have one, start with [Set up an account](https://docs.ownit.xyz/getting-started/account-set-up.md).
+You need an active evaluation. If you do not have one, start with [Set up an account](https://www.fundid.fun/docs/getting-started/account-set-up.md).
 
-![OWNIT trading terminal for a 100k evaluation: BTC-USD chart, order book, a 5,000 long BTC market order at 5x in the order panel, open positions, and prop rules.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/your-first-trade-desk.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=67b79e13c00413095f52f3e857c1308e)
+![FUNDID trading terminal for a 100k evaluation: BTC-USD chart, order book, a 5,000 long BTC market order at 5x in the order panel, open positions, and prop rules.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/your-first-trade-desk.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=67b79e13c00413095f52f3e857c1308e)
 
 **1. Select a market**
 
@@ -18,7 +18,7 @@ Open **Markets**, pick a market, and select **Open Full View**. The chart shows 
 
 In the Order panel, choose Long or Short, Market or Limit order, and a trade size. A market order fills straight away at the best prices in the order book, which can be slightly different from the price you see. This is called slippage. A limit order rests at the price you set. You can add a take profit and a stop loss if you want the exits set now; they are listed under the order in **Orders**.
 
-The panel shows liquidation price, margin required, and the fee before you submit. That fee is one leg: rates and round-trip examples are in [Fees](https://docs.ownit.xyz/resources/fees.md).
+The panel shows liquidation price, margin required, and the fee before you submit. That fee is one leg: rates and round-trip examples are in [Fees](https://www.fundid.fun/docs/resources/fees.md).
 
 **3. Place the order**
 

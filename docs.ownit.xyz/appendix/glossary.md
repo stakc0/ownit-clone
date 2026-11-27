@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Glossary
@@ -37,7 +37,7 @@
 | **Collateral Value** | The current USD value of the assets supporting an account. In a USDC-only account, it may be calculated as `USDC Balance × USDC Oracle Price` |
 | **Countdown** | The time remaining until the next scheduled event, typically the next perpetual funding calculation or payment. |
 | **Counterparty** | The participant or entity on the opposite side of a trade or financial contract. |
-| **Cross Margin** | A margin mode where a position draws on all the available margin in the account, shared with other cross positions. A loss on one reduces the margin left for the others. Not available on every market; see [Markets](https://docs.ownit.xyz/resources/markets.md#margin-modes). |
+| **Cross Margin** | A margin mode where a position draws on all the available margin in the account, shared with other cross positions. A loss on one reduces the margin left for the others. Not available on every market; see [Markets](https://www.fundid.fun/docs/resources/markets.md#margin-modes). |
 | **Derivative** | A financial instrument whose value is based on another asset, rate, or index, such as a future, option, perpetual, or CFD. |
 | **Discounted Unrealized P\&L** | Unrealized profit after a risk haircut has been applied before it counts as collateral. Unrealized losses are normally counted in full. |
 | **Entry Price** | The average price at which the current position was established. Additional fills may change the average entry basis. |
@@ -57,7 +57,7 @@
 | **Indicators** | Mathematical tools applied to chart data, such as moving averages, RSI, MACD, or volatility measures. |
 | **Initial Margin** | The minimum collateral required to open a leveraged position or increase exposure. It is usually higher than the maintenance margin. |
 | **Insurance Fund** | A reserve that absorbs losses left by liquidated or bankrupt accounts before those losses must be passed to other market participants. |
-| **Isolated Margin** | A margin mode where a position has its own margin. If it is liquidated, only that margin is lost and other positions are not affected. The only mode on some markets; see [Markets](https://docs.ownit.xyz/resources/markets.md#margin-modes). |
+| **Isolated Margin** | A margin mode where a position has its own margin. If it is liquidated, only that margin is lost and other positions are not affected. The only mode on some markets; see [Markets](https://www.fundid.fun/docs/resources/markets.md#margin-modes). |
 | **Last Resort Mechanism (LR Mechanism)** | An emergency, time-based process used when positions cannot be closed normally because liquidity is insufficient. It settles or transfers exposure to limit further losses. |
 | **Leverage** | Using margin to control exposure larger than the capital committed. It magnifies both returns and losses. |
 | **Limit Order** | An instruction to buy or sell only at a specified price or better. Price is controlled, but execution is not guaranteed. |
@@ -75,8 +75,8 @@
 | **Margin Required** | The collateral needed to place a proposed order at the selected size, price, and leverage. |
 | **Mark Price** | A calculated fair-value reference used for unrealized P\&L, margin, funding, trigger orders, and liquidation. It is designed to be more stable than the latest trade price. |
 | **Market Order** | An instruction to trade immediately at the best available prices. Execution is prioritized, but the final price may be affected by the spread, market depth, and slippage. |
-| **Max Daily Loss** | The most an account can lose within a single trading day before breaching the rule. On OWNIT it is 3% of the start-of-day balance: a snapshot of balance at 00:00 UTC, closed trades only. The resulting floor is checked against equity. |
-| **Max Loss** | The most an account can lose over its whole life before breaching the rule. On OWNIT it is 8% of the starting balance: a fixed floor that does not rise with profit, checked against equity. |
+| **Max Daily Loss** | The most an account can lose within a single trading day before breaching the rule. On FUNDID it is 3% of the start-of-day balance: a snapshot of balance at 00:00 UTC, closed trades only. The resulting floor is checked against equity. |
+| **Max Loss** | The most an account can lose over its whole life before breaching the rule. On FUNDID it is 8% of the starting balance: a fixed floor that does not rise with profit, checked against equity. |
 | **Minimum Payout** | Once funded, available profit can be requested for payout starting from \$20. |
 | **Network Risk** | The risk that a blockchain’s congestion, outages, security vulnerabilities, or other failures disrupt transactions or asset access. |
 | **Open Interest** | The total number or value of derivative contracts that remain open. It measures outstanding exposure, not total trading volume. |

@@ -1,12 +1,12 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Leverage
 
 > Leverage set by market, and what a 1% move does at each level.
 
-Leverage is exposure divided by margin. The leverage is set per market and tops out at 5x: 5x on Bitcoin, Ethereum, gold, silver, oil, indices, and FX; 3x on most equities and ETFs; 2x on everything else. Each market's cap is on the [Markets](https://docs.ownit.xyz/resources/markets.md) table and next to the symbol on the trading screen.
+Leverage is exposure divided by margin. The leverage is set per market and tops out at 5x: 5x on Bitcoin, Ethereum, gold, silver, oil, indices, and FX; 3x on most equities and ETFs; 2x on everything else. Each market's cap is on the [Markets](https://www.fundid.fun/docs/resources/markets.md) table and next to the symbol on the trading screen.
 
 ## How leverage works
 

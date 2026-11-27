@@ -1,10 +1,10 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Smart contract
 
-The OWNIT contract on Solana records the whole account lifecycle. You do not have to trust anything you see on the platform. You can check all of it.
+The FUNDID contract on Solana records the whole account lifecycle. You do not have to trust anything you see on the platform. You can check all of it.
 
 ## What is recorded
 
@@ -24,7 +24,7 @@ The OWNIT contract on Solana records the whole account lifecycle. You do not hav
 >
 > Payouts settle on-chain, in USDC on Solana.
 
-Each of these has an explorer record you can open yourself, from the platform with **View on Explorer** or from the contract address below. The record sits outside OWNIT: anyone with the link can read it, and it cannot be edited or backdated once written. Every figure the interface shows can be checked against it, so a result cannot be faked. See [Verification](https://docs.ownit.xyz/platform/verification.md) for how to open a record.
+Each of these has an explorer record you can open yourself, from the platform with **View on Explorer** or from the contract address below. The record sits outside FUNDID: anyone with the link can read it, and it cannot be edited or backdated once written. Every figure the interface shows can be checked against it, so a result cannot be faked. See [Verification](https://www.fundid.fun/docs/platform/verification.md) for how to open a record.
 
 ## Contract address
 

@@ -42,9 +42,18 @@
     });
   };
 
+  const hideDiscord = () => {
+    document.querySelectorAll("a,button,[role=button]").forEach((el) => {
+      const text = (el.textContent || "").toLowerCase();
+      const label = `${el.getAttribute("aria-label") || ""} ${el.getAttribute("title") || ""}`.toLowerCase();
+      if (text.includes("discord") || label.includes("discord")) el.style.display = "none";
+    });
+  };
+
   const apply = () => {
     applyText(document.body);
     applyLogo();
+    hideDiscord();
     document.body.dataset.brand = brand.shortName || brand.name || "brand";
   };
 

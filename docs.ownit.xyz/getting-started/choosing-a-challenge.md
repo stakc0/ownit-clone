@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Choose an evaluation
@@ -20,7 +20,7 @@
 
 ## Trading objectives
 
-| Parameter | OWNIT 1-step evaluation |
+| Parameter | FUNDID 1-step evaluation |
 | - | - |
 | Profit target | 10% of starting balance |
 | Max loss | 8% of starting balance, static |
@@ -35,7 +35,7 @@
 
 > [!NOTE]
 >
-> How each objective is measured, with a \$100,000 example: [Rulebook](https://docs.ownit.xyz/resources/rulebook.md).
+> How each objective is measured, with a \$100,000 example: [Rulebook](https://www.fundid.fun/docs/resources/rulebook.md).
 
 ## Account sizes and fees
 
@@ -57,7 +57,7 @@ The objectives are the same at every size. Only the account size and the fee cha
 
 Every size trades the same 98 markets: crypto and TradFi perpetuals.
 
-> [card] [Markets](https://docs.ownit.xyz/resources/markets.md)
+> [card] [Markets](https://www.fundid.fun/docs/resources/markets.md)
 >
 > Every market with its leverage cap and notional limit.
 

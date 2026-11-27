@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Rulebook
@@ -8,7 +8,7 @@
 
 > [!NOTE]
 >
-> OWNIT is in private beta.
+> FUNDID is in private beta.
 
 ## Definitions
 
@@ -60,7 +60,7 @@ You can lose 3% of your start-of-day balance in one day. The floor is set at 00:
 >
 > The 00:00 UTC snapshot is your **balance**, not your equity. Unrealized P\&L on a position held through midnight is not in it, so it does not move the next day's floor. The floor is then checked against equity for the rest of the day.
 
-[Max daily loss: the floor recut at 00:00 UTC, and From breach](https://app.ownit.xyz/embed/prop-rules/daily-loss?percent=3)
+[Max daily loss: the floor recut at 00:00 UTC, and From breach](https://www.fundid.fun/app/embed/prop-rules/daily-loss?percent=3)
 
 ```text Daily floor theme={null}
 Daily floor = start-of-day balance − 3% × start-of-day balance
@@ -83,7 +83,7 @@ $100,000 × 0.97 = $97,000
 
 You can lose 8% of your starting balance over the whole account. One floor, set at purchase. It does not rise when you profit.
 
-[Max loss: a fixed breach level that does not move with profit](https://app.ownit.xyz/embed/prop-rules/max-drawdown?percent=8)
+[Max loss: a fixed breach level that does not move with profit](https://www.fundid.fun/app/embed/prop-rules/max-drawdown?percent=8)
 
 ```text Max floor theme={null}
 Max floor = starting balance × (1 − 8%)
@@ -112,7 +112,7 @@ After three losing days the daily floor can sit below the max floor; then the ma
 
 Reach 10% above your starting balance to pass. The target is measured on balance, so only closed trades count. There is no time limit and no minimum number of trading days.
 
-[Profit target: balance against the target line](https://app.ownit.xyz/embed/prop-rules/profit-target?percent=10)
+[Profit target: balance against the target line](https://www.fundid.fun/app/embed/prop-rules/profit-target?percent=10)
 
 ```text Profit target theme={null}
 Target = starting balance × 1.10
@@ -124,7 +124,7 @@ $100,000 × 1.10 = $110,000
 
 Your single best day may not be more than 50% of the sum of your profitable days. Losing days are not subtracted; they simply do not count. The rule gates claiming a funded account and requesting a payout. It never breaches the account.
 
-[Best day: one account clearing the 50% cap and one still over it](https://app.ownit.xyz/embed/prop-rules/best-day?percent=50)
+[Best day: one account clearing the 50% cap and one still over it](https://www.fundid.fun/app/embed/prop-rules/best-day?percent=50)
 
 ```text Best day theme={null}
 Day 1   closed profit   +$10,000
@@ -140,11 +140,11 @@ Day 1 is the best, representing 62.5% of the realized profit, which is over the 
 
 While Day 1 stays your best day, the sum of your profitable days has to be at least \$20,000 for the rule to be satisfied: another \$4,000 from profitable days. Account size does not enter into it; the rule is a ratio. The readout on the Desk shows where you stand.
 
-> [card] [Claim a funded account](https://docs.ownit.xyz/trading/funding.md)
+> [card] [Claim a funded account](https://www.fundid.fun/docs/trading/funding.md)
 >
 > What you need before claiming, what resets, what stays, and when payouts open.
 
-> [card] [Payouts](https://docs.ownit.xyz/platform/payouts.md)
+> [card] [Payouts](https://www.fundid.fun/docs/platform/payouts.md)
 >
 > Payout terms, how to request one, and what the payout table records.
 
@@ -161,7 +161,7 @@ While Day 1 stays your best day, the sum of your profitable days has to be at le
 
 ## What is not restricted
 
-| Rule | On OWNIT |
+| Rule | On FUNDID |
 | - | - |
 | Time limit | None |
 | Minimum trading days | None |
@@ -187,11 +187,11 @@ The fee refund is claimed once, on the first funded account where you qualified 
 
 ## Also read
 
-> [card] [Trading conduct](https://docs.ownit.xyz/appendix/trading-conduct.md)
+> [card] [Trading conduct](https://www.fundid.fun/docs/appendix/trading-conduct.md)
 >
 > The conduct expected on every account, whatever your strategy.
 
-> [card] [Fees](https://docs.ownit.xyz/resources/fees.md)
+> [card] [Fees](https://www.fundid.fun/docs/resources/fees.md)
 >
 > Maker and taker rates, funding, worked examples, and what is free.
 

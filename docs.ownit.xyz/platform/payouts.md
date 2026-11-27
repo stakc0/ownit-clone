@@ -1,5 +1,5 @@
 > ## Documentation Index
-> Fetch the complete documentation index at: https://docs.ownit.xyz/llms.txt
+> Fetch the complete documentation index at: https://www.fundid.fun/docs/llms.txt
 > Use this file to discover all available pages before exploring further.
 
 # Payouts
@@ -8,7 +8,7 @@
 
 Request a payout from a funded account. Payouts settle in USDC on Solana to the address you provide us with, and arrive within about an hour.
 
-![OWNIT Payouts: profit available for payout with Request payout, pending and lifetime paid totals, and a payouts table with status, account, dates, transaction hash, USDC on Solana, and gross and net amounts.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/payouts.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=fe94b2a6b02f18c51c336674529ac797)
+![FUNDID Payouts: profit available for payout with Request payout, pending and lifetime paid totals, and a payouts table with status, account, dates, transaction hash, USDC on Solana, and gross and net amounts.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/payouts.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=fe94b2a6b02f18c51c336674529ac797)
 
 | Term | Value |
 | - | - |
@@ -32,7 +32,7 @@ The summary at the top of the page shows available profit, pending, lifetime pai
 4. Review the amount, the evaluation fee refund if this is your first payout, and the self-billed invoice.
 5. Confirm.
 
-![OWNIT Request payout form: 927.00 at a 90% Reward from 1,030.00 profit plus a 239.00 challenge fee refund, receipt email, current wallet as the destination, USDC on Solana, and Confirm, beside a payout summary of 1,166.00 USDC.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/payout-request.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=f5dd60efe8db7bd4cb753662bae3b27b)
+![FUNDID Request payout form: 927.00 at a 90% Reward from 1,030.00 profit plus a 239.00 challenge fee refund, receipt email, current wallet as the destination, USDC on Solana, and Confirm, beside a payout summary of 1,166.00 USDC.](https://mintcdn.com/ownit/aO3qGHRwPWoqlsvf/images/payout-request.webp?fit=max\&auto=format\&n=aO3qGHRwPWoqlsvf\&q=85\&s=f5dd60efe8db7bd4cb753662bae3b27b)
 
 > [!WARNING]
 >
