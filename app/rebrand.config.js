@@ -2,7 +2,7 @@ window.OWNIT_BRAND = {
   name: "FUNDID",
   shortName: "FUNDID",
   logoUrl: "/fundid-logo.svg",
-  faviconUrl: "/fundid-logo.svg",
+  faviconUrl: "/fundid-favicon.svg",
   colors: {
     background: "#050807",
     surface: "#101614",

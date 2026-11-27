@@ -1,13 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
-  <title>Fundid</title>
-  <desc>Fundid geometric F mark</desc>
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#52dfa7"/>
-      <stop offset="1" stop-color="#b8ffe0"/>
-    </linearGradient>
-  </defs>
-  <rect width="256" height="256" rx="64" fill="#050807"/>
-  <path d="M72 48h120v42H116v27h62v39h-62v52H72V48Z" fill="url(#g)"/>
-  <path d="M116 90h76v27h-76z" fill="#050807" opacity=".9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="32" viewBox="0 0 136 32" fill="none" role="img" aria-labelledby="title">
+  <title id="title">FUNDID</title>
+  <g fill="#fff">
+    <path d="M32.618 15.962c0 .135-.206.207-.458.23-6.492.597-10.479.674-12.617 2.551-2.21 1.946-2.432 5.963-2.865 12.792-.016.226-.1.283-.176.283-.114 0-.144-.086-.168-.318-.524-6.2-.753-10.62-2.646-12.506-2.062-2.076-4.914-2.178-13.332-2.8C.15 16.17 0 16.13 0 15.997c0-.135.14-.196.356-.21 7.605-.44 10.74-.723 12.779-2.447 2.146-1.822 2.687-4.517 3.29-12.99.02-.213.077-.35.227-.35s.18.131.194.375c.461 7.865.713 10.668 2.78 12.588 1.906 1.786 5.335 2.222 12.534 2.826.296.022.458.06.458.173Z"/>
+    <text x="39" y="23" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="-.5">FUNDID</text>
+  </g>
 </svg>

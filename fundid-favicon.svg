@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fundid">
+  <rect width="64" height="64" rx="16" fill="#050807"/>
+  <path d="M18 12h30v10H29v7h16v10H29v13H18V12Z" fill="#52dfa7"/>
+  <path d="M29 22h19v7H29z" fill="#050807"/>
+</svg>
