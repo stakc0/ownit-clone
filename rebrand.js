@@ -62,7 +62,7 @@
       const badge = document.createElement("div");
       badge.dataset.fundidPumpfun = "true";
       badge.style.cssText = "display:inline-flex;align-items:center;gap:8px;height:24px;color:rgba(240,242,243,.9);font:600 14px/1 Inter,system-ui,sans-serif;letter-spacing:-.02em;";
-      badge.innerHTML = '<img src="/pumpfun-logo.jpg" alt="pump.fun" width="24" height="24" style="display:block;width:24px;height:24px;border-radius:50%;object-fit:cover;flex:none"><span>pump.fun</span>';
+      badge.innerHTML = '<img src="/pumpfun-logo.png" alt="pump.fun" width="24" height="24" style="display:block;width:24px;height:24px;border-radius:50%;object-fit:cover;flex:none"><span>pump.fun</span>';
       original.replaceWith(badge);
       block.dataset.fundidPumpfun = "true";
     });
@@ -96,6 +96,7 @@
     if (!section || document.getElementById("fundid-market-strip")) return;
     const strip = document.createElement("div");
     strip.id = "fundid-market-strip";
+    strip.style.cssText = "display:flex;align-items:center;gap:18px;width:100%;box-sizing:border-box;padding:72px 24px 0;margin-bottom:28px;overflow:hidden;";
     strip.innerHTML = `
       <span style="flex:none;font-family:var(--font-geist-mono,ui-monospace,SFMono-Regular,Menlo,monospace);font-size:11px;line-height:16px;letter-spacing:.06em;text-transform:uppercase;color:rgba(232,232,230,.75)">100+ MEMECOINS</span>
       <div style="flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent)">
@@ -158,6 +159,10 @@
 
   const apply = () => {
     applyText(document.body);
+    document.querySelectorAll('a[href*="app.ownit.xyz"], a[href="/app/index.html"]').forEach((link) => {
+      link.href = "/app/auth";
+      link.removeAttribute("target");
+    });
     document.querySelectorAll("[aria-label], [title], [alt]").forEach((el) => {
       for (const attr of ["aria-label", "title", "alt"]) {
         const value = el.getAttribute(attr);
