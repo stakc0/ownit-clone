@@ -1,8 +1,8 @@
 window.OWNIT_BRAND = {
   name: "FUNDID",
   shortName: "FUNDID",
-  logoUrl: "/fundid-logo.png",
-  faviconUrl: "/fundid-logo.png",
+  logoUrl: "/fundid-logo.svg",
+  faviconUrl: "/fundid-favicon.svg",
   colors: {
     background: "#050807",
     surface: "#101614",
@@ -17,8 +17,8 @@ window.OWNIT_BRAND = {
     "OWNIT": "FUNDID",
     "Ownit": "Fundid",
     "ownit.xyz": "fundid.fun",
-    "You trade. We fund it.": "Pass the evaluation. Earn real money.",
-    "Get funded with up to $100K, and keep up to 90% of your profits in USDC.": "Pass your paper-trading evaluation for memecoins and earn real money from your edge.",
+    "Pass the evaluation. Earn real money.": "Pass the evaluation. Earn real money.",
+    "Pass your paper-trading evaluation for memecoins and earn real money from your edge.": "Pass your paper-trading evaluation for memecoins and earn real money from your edge.",
     "100+ markets": "100+ MEMECOINS",
     "Get invite code": "Start evaluation",
     "HOW IT WORKS": "HOW FUNDID WORKS",
