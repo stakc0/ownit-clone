@@ -1,19 +1,27 @@
 window.OWNIT_BRAND = {
-  name: "OWNIT",
-  shortName: "OWNIT",
-  logoUrl: "",
-  faviconUrl: "",
+  name: "FUNDID",
+  shortName: "FUNDID",
+  logoUrl: "/fundid-logo.svg",
+  faviconUrl: "/fundid-logo.svg",
   colors: {
-    background: "#000000",
-    surface: "#111111",
-    foreground: "#f5f5f5",
-    muted: "#969696",
-    accent: "#97fce4",
-    accentStrong: "#00ffa3"
+    background: "#050807",
+    surface: "#101614",
+    foreground: "#f4fff9",
+    muted: "#8da79b",
+    accent: "#52dfa7",
+    accentStrong: "#52dfa7"
   },
   text: {
-    "OWNIT.xyz": "OWNIT.xyz",
-    "You trade. We fund it.": "You trade. We fund it.",
-    "Get funded with up to $100K, and keep up to 90% of your profits in USDC.": "Get funded with up to $100K, and keep up to 90% of your profits in USDC."
+    "OWNIT.xyz": "FUNDID",
+    "OWNIT.XYZ": "FUNDID",
+    "OWNIT": "FUNDID",
+    "You trade. We fund it.": "Pass the evaluation. Earn real money.",
+    "Get funded with up to $100K, and keep up to 90% of your profits in USDC.": "Pass your paper-trading evaluation for memecoins and earn real money from your edge.",
+    "Get invite code": "Start evaluation",
+    "HOW IT WORKS": "HOW FUNDID WORKS",
+    "Join": "Choose an account",
+    "Pick an account from $5,000 to $100,000 and pay a one-time fee.": "Choose a funded memecoin account and pay the evaluation fee.",
+    "Trade perpetual futures 24/7. Hit the profit target in your evaluation. No minimum trading days.": "Trade memecoins in paper mode, prove your risk management, and hit the target.",
+    "Get funded and request an instant payout whenever you’re in profit. Keep up to 90%, paid in USDC.": "Pass your evaluation, receive a funded account, and earn real money from profitable trading."
   }
 };

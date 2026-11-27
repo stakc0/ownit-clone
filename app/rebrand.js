@@ -32,10 +32,13 @@
       const hint = `${img.alt || ""} ${img.src || ""}`.toLowerCase();
       if (hint.includes("logo") || hint.includes("ownit") || img.closest("header,nav")) {
         img.src = brand.logoUrl;
+        img.alt = `${brand.name || "Brand"} logo`;
+        img.style.cursor = "pointer";
+        img.onclick = () => { window.location.href = "/"; };
       }
     });
     document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]').forEach((link) => {
-      if (brand.faviconUrl || brand.logoUrl) link.href = brand.faviconUrl || brand.logoUrl;
+      link.href = brand.faviconUrl || brand.logoUrl;
     });
   };
 
@@ -49,9 +52,11 @@
   style.textContent = `
     :root { color-scheme: dark; }
     body { background: var(--brand-background, #000) !important; color: var(--brand-foreground, #f5f5f5); }
-    a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--brand-accent, #97fce4) !important; outline-offset: 3px; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--brand-accent, #52dfa7) !important; outline-offset: 3px; }
     [data-brand] img { transition: transform .2s ease, filter .2s ease; }
-    [data-brand] img:hover { transform: scale(1.04); }
+    [data-brand] img:hover { transform: scale(1.04); filter: drop-shadow(0 0 14px color-mix(in srgb, var(--brand-accent) 45%, transparent)); }
+    [data-brand] button:hover, [data-brand] a:hover { border-color: var(--brand-accent, #52dfa7); }
+    [data-brand] ::selection { background: var(--brand-accent, #52dfa7); color: #04110b; }
   `;
   document.head.appendChild(style);
   const observer = new MutationObserver(() => apply());
