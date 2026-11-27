@@ -33,6 +33,7 @@
       if (hint.includes("logo") || hint.includes("ownit") || img.closest("header,nav")) {
         img.src = brand.logoUrl;
         img.alt = `${brand.name || "Brand"} logo`;
+        img.style.objectFit = "contain";
         img.style.cursor = "pointer";
         img.onclick = () => { window.location.href = "/"; };
       }
@@ -47,7 +48,7 @@
       const img = document.createElement("img");
       img.src = brand.logoUrl;
       img.alt = `${brand.name || "Brand"} logo`;
-      img.style.cssText = "display:block;width:100%;height:auto;max-width:100%;";
+      img.style.cssText = "display:block;width:100%;height:auto;max-width:100%;object-fit:contain;";
       img.onclick = () => { window.location.href = "/"; };
       svg.replaceWith(img);
     });
