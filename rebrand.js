@@ -54,6 +54,20 @@
     });
   };
 
+  const ensurePumpFunBacking = () => {
+    document.querySelectorAll('[data-framer-name="Backed by"]').forEach((block) => {
+      if (block.dataset.fundidPumpfun === "true") return;
+      const original = block.querySelector('[data-framer-name="Solana Incubator"]');
+      if (!original) return;
+      const badge = document.createElement("div");
+      badge.dataset.fundidPumpfun = "true";
+      badge.style.cssText = "display:inline-flex;align-items:center;gap:8px;height:24px;color:rgba(240,242,243,.9);font:600 14px/1 Inter,system-ui,sans-serif;letter-spacing:-.02em;";
+      badge.innerHTML = '<img src="/pumpfun-logo.jpg" alt="pump.fun" width="24" height="24" style="display:block;width:24px;height:24px;border-radius:50%;object-fit:cover;flex:none"><span>pump.fun</span>';
+      original.replaceWith(badge);
+      block.dataset.fundidPumpfun = "true";
+    });
+  };
+
   const removeWatermark = () => {
     document.querySelectorAll('[data-framer-name*="watermark" i], [class*="watermark" i]').forEach((el) => el.remove());
     document.querySelectorAll("a,div,span,p").forEach((el) => {
@@ -151,6 +165,7 @@
       }
     });
     applyLogo();
+    ensurePumpFunBacking();
     normalizeAccentColors();
     loadMemecoins();
     removeWatermark();
