@@ -40,6 +40,25 @@
     document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"]').forEach((link) => {
       link.href = brand.faviconUrl || brand.logoUrl;
     });
+
+    // The captured Framer footer renders its wordmark as an inline SVG,
+    // so the normal image replacement above cannot reach it.
+    document.querySelectorAll('svg[aria-label="OWNIT"], svg[aria-label="Ownit"]').forEach((svg) => {
+      const img = document.createElement("img");
+      img.src = brand.logoUrl;
+      img.alt = `${brand.name || "Brand"} logo`;
+      img.style.cssText = "display:block;width:100%;height:auto;max-width:100%;";
+      img.onclick = () => { window.location.href = "/"; };
+      svg.replaceWith(img);
+    });
+  };
+
+  const removeWatermark = () => {
+    document.querySelectorAll('[data-framer-name*="watermark" i], [class*="watermark" i]').forEach((el) => el.remove());
+    document.querySelectorAll("a,div,span,p").forEach((el) => {
+      const text = (el.textContent || "").trim();
+      if (/^(made|built|created)\s+(in|with)\s+framer$/i.test(text)) el.remove();
+    });
   };
 
   const hideDiscord = () => {
@@ -53,6 +72,7 @@
   const apply = () => {
     applyText(document.body);
     applyLogo();
+    removeWatermark();
     hideDiscord();
     document.body.dataset.brand = brand.shortName || brand.name || "brand";
   };
