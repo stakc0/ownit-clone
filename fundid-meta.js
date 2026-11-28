@@ -1,5 +1,5 @@
 (() => {
-  const CA = "CVQdEEYr5WG9RVk1gymiCUyC23QpFWrHwce6h9LU6fun";
+  const CA = "KQpa5xcjCAU5ZbzjvqvY5NYBZYNBQGXk3y333eckfun";
   const add = () => {
     if (document.getElementById("fundid-meta")) return;
     const bar = document.createElement("div");
